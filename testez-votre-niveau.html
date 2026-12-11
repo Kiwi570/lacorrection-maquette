@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Testez votre niveau d&#39;orthographe : La Correction</title>
+<meta name="description" content="Huit questions tirées des fautes les plus fréquentes des manuscrits, avec une explication après chaque réponse.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lacorrection-maquette.vercel.app/testez-votre-niveau">
+<style>:root{--fond:#FBFAF7;--texte:#1C1B19;--voile-fond:#ECE7DC;--ouverture-fond:#FBFAF7;--menu-fond:#FBFAF7}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/literata-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/public-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Literata';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Literata secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FBFAF7">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Correction">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Testez votre niveau d&#39;orthographe : La Correction">
+<meta property="og:description" content="Huit questions tirées des fautes les plus fréquentes des manuscrits, avec une explication après chaque réponse.">
+<meta property="og:url" content="https://lacorrection-maquette.vercel.app/testez-votre-niveau">
+<meta property="og:image" content="https://lacorrection-maquette.vercel.app/assets/partage/test-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Test d&#39;orthographe de La Correction">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"La Correction","url":"https://lacorrection-maquette.vercel.app/","email":"contact@lacorrection.fr","description":"Correction de manuscrits, de mémoires et de thèses par un correcteur professionnel.","areaServed":["France","Belgique","Suisse","Québec","Canada"],"priceRange":"dès 0,007 € par mot"}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="page" aria-hidden="true"><div class="voile-contenu"><img class="voile-marque" src="/assets/images/logo-240.webp" alt="" width="104" height="36"><span data-voile-libelle>Testez votre niveau</span><span class="voile-folio">‸</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <p class="ouverture-nom" data-ouverture-objet>La Co<span class="ouverture-insere">r</span>rection</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Correcteur professionnel</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="La Correction" data-libelle="Accueil">
+      <img class="logo-img" src="/assets/images/logo-240.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="116px" alt="" width="116" height="40">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/prestations-tarifs" data-libelle="Prestations et tarifs">Prestations et tarifs</a></li><li><a href="/memoires-theses" data-libelle="Mémoires et thèses">Mémoires et thèses</a></li><li><a href="/testez-votre-niveau" data-libelle="Testez votre niveau" aria-current="page">Testez votre niveau</a></li><li><a href="/devis" data-libelle="Devis et contact">Devis et contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/devis" data-libelle="Devis et contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/prestations-tarifs" class="menu-lien" data-libelle="Prestations et tarifs">Prestations et tarifs</a></li><li style="--i:2"><a href="/memoires-theses" class="menu-lien" data-libelle="Mémoires et thèses">Mémoires et thèses</a></li><li style="--i:3"><a href="/testez-votre-niveau" class="menu-lien" data-libelle="Testez votre niveau" aria-current="page">Testez votre niveau</a></li><li style="--i:4"><a href="/devis" class="menu-lien" data-libelle="Devis et contact">Devis et contact</a></li></ul>
+  <p class="menu-contact"><a href="/devis" class="bouton" data-libelle="Devis et contact">Demander un devis</a></p>
+  <p class="menu-mail"><a href="mailto:contact@lacorrection.fr">contact@lacorrection.fr</a><br>Réponse personnelle sous 24 h ouvrées.</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="t-ouverture" id="debut">
+  <div class="t-ouverture-texte">
+    <h1 data-anime="lignes">Testez votre niveau</h1>
+    <p class="masque-ecran-bas">Huit questions tirées des fautes les plus fréquentes des manuscrits, avec une explication après chaque réponse. Le test complet en compte 25.</p>
+    <p class="p-actions"><a class="bouton" href="#quiz" data-action-principale data-sans-transition>Commencer le test</a></p>
+    <p class="p-info" data-info-cle>Une explication après chaque réponse</p>
+  </div>
+  <div class="quiz" id="quiz" data-quiz data-iris-centre data-effet="quiz" data-visuel data-resultat="Voir mon résultat" data-ouvre>
+    <div class="quiz-tete">
+      <p class="quiz-compte"><span data-quiz-n>1</span> sur 8</p>
+      <div class="quiz-barre" aria-hidden="true"><span data-quiz-barre></span></div>
+    </div>
+    <ol class="quiz-questions">
+      <li class="quiz-q" data-quiz-q="0">
+        <p class="quiz-famille">Participes passés</p>
+        <p class="quiz-phrase">Des fautes, il en a <span class="quiz-trou" data-quiz-trou>…</span> des dizaines dans ce chapitre.</p>
+        <div class="quiz-choix" data-typo-ignorer role="group" aria-label="Question 1">
+          <button type="button" class="choix" data-choix="0" data-bon="1">relevé</button><button type="button" class="choix" data-choix="1" data-bon="0">relevées</button>
+        </div>
+        <div class="quiz-explication" data-quiz-explication aria-live="polite" hidden><p><strong data-quiz-verdict></strong> Avec le pronom « en », le participe passé conjugué avec « avoir » reste en général invariable : il en a relevé.</p></div>
+      </li><li class="quiz-q" data-quiz-q="1" hidden>
+        <p class="quiz-famille">Subjonctif</p>
+        <p class="quiz-phrase">Il <span class="quiz-trou" data-quiz-trou>…</span> fallu prévenir l&#39;éditeur plus tôt.</p>
+        <div class="quiz-choix" data-typo-ignorer role="group" aria-label="Question 2">
+          <button type="button" class="choix" data-choix="0" data-bon="0">eut</button><button type="button" class="choix" data-choix="1" data-bon="1">eût</button>
+        </div>
+        <div class="quiz-explication" data-quiz-explication aria-live="polite" hidden><p><strong data-quiz-verdict></strong> Au sens de « il aurait fallu », on emploie le subjonctif plus-que-parfait, avec un accent circonflexe : il eût fallu.</p></div>
+      </li><li class="quiz-q" data-quiz-q="2" hidden>
+        <p class="quiz-famille">Homophones grammaticaux</p>
+        <p class="quiz-phrase">Mes éditeurs ? Je <span class="quiz-trou" data-quiz-trou>…</span> ai envoyé le manuscrit hier.</p>
+        <div class="quiz-choix" data-typo-ignorer role="group" aria-label="Question 3">
+          <button type="button" class="choix" data-choix="0" data-bon="1">leur</button><button type="button" class="choix" data-choix="1" data-bon="0">leurs</button>
+        </div>
+        <div class="quiz-explication" data-quiz-explication aria-live="polite" hidden><p><strong data-quiz-verdict></strong> Devant un verbe, « leur » est un pronom personnel : il ne prend jamais de s.</p></div>
+      </li><li class="quiz-q" data-quiz-q="3" hidden>
+        <p class="quiz-famille">Typographie</p>
+        <p class="quiz-phrase">Laquelle de ces répliques respecte l&#39;usage français ?</p>
+        <div class="quiz-choix" data-typo-ignorer role="group" aria-label="Question 4">
+          <button type="button" class="choix" data-choix="0" data-bon="0">— Tu viens?</button><button type="button" class="choix" data-choix="1" data-bon="1">— Tu viens ?</button>
+        </div>
+        <div class="quiz-explication" data-quiz-explication aria-live="polite" hidden><p><strong data-quiz-verdict></strong> En français, une espace insécable précède le point d&#39;interrogation, le point d&#39;exclamation, le deux-points et le point-virgule.</p></div>
+      </li><li class="quiz-q" data-quiz-q="4" hidden>
+        <p class="quiz-famille">Subjonctif</p>
+        <p class="quiz-phrase">Quoi qu&#39;il <span class="quiz-trou" data-quiz-trou>…</span> , le texte partira lundi.</p>
+        <div class="quiz-choix" data-typo-ignorer role="group" aria-label="Question 5">
+          <button type="button" class="choix" data-choix="0" data-bon="1">arrive</button><button type="button" class="choix" data-choix="1" data-bon="0">arrivera</button>
+        </div>
+        <div class="quiz-explication" data-quiz-explication aria-live="polite" hidden><p><strong data-quiz-verdict></strong> « Quoi que » se construit avec le subjonctif : quoi qu&#39;il arrive.</p></div>
+      </li><li class="quiz-q" data-quiz-q="5" hidden>
+        <p class="quiz-famille">Accords délicats</p>
+        <p class="quiz-phrase">Elles se sont <span class="quiz-trou" data-quiz-trou>…</span> la main.</p>
+        <div class="quiz-choix" data-typo-ignorer role="group" aria-label="Question 6">
+          <button type="button" class="choix" data-choix="0" data-bon="1">serré</button><button type="button" class="choix" data-choix="1" data-bon="0">serrées</button>
+        </div>
+        <div class="quiz-explication" data-quiz-explication aria-live="polite" hidden><p><strong data-quiz-verdict></strong> « Se » est ici complément indirect (serrer la main à quelqu&#39;un) et le complément direct, « la main », vient après le verbe : pas d&#39;accord.</p></div>
+      </li><li class="quiz-q" data-quiz-q="6" hidden>
+        <p class="quiz-famille">Accords délicats</p>
+        <p class="quiz-phrase">Ces deux romans sont des plus <span class="quiz-trou" data-quiz-trou>…</span> .</p>
+        <div class="quiz-choix" data-typo-ignorer role="group" aria-label="Question 7">
+          <button type="button" class="choix" data-choix="0" data-bon="0">passionnant</button><button type="button" class="choix" data-choix="1" data-bon="1">passionnants</button>
+        </div>
+        <div class="quiz-explication" data-quiz-explication aria-live="polite" hidden><p><strong data-quiz-verdict></strong> « Des plus » signifie « parmi les plus » : l&#39;adjectif qui suit se met au pluriel.</p></div>
+      </li><li class="quiz-q" data-quiz-q="7" hidden>
+        <p class="quiz-famille">Participes passés</p>
+        <p class="quiz-phrase">Les lettres qu&#39;elle a <span class="quiz-trou" data-quiz-trou>…</span> sont restées dans le tiroir.</p>
+        <div class="quiz-choix" data-typo-ignorer role="group" aria-label="Question 8">
+          <button type="button" class="choix" data-choix="0" data-bon="0">écrit</button><button type="button" class="choix" data-choix="1" data-bon="1">écrites</button>
+        </div>
+        <div class="quiz-explication" data-quiz-explication aria-live="polite" hidden><p><strong data-quiz-verdict></strong> Avec « avoir », le participe passé s&#39;accorde avec le complément direct placé avant lui : « qu&#39; », mis pour « les lettres ».</p></div>
+      </li>
+    </ol>
+    <div class="quiz-resultat" data-quiz-resultat hidden aria-live="polite" data-bilans="[&quot;Les pièges courants vous attendent au tournant : une relecture professionnelle vous rendra service.&quot;,&quot;Des bases solides, et quelques pièges classiques qui passent encore.&quot;,&quot;Très bon niveau : il ne reste que les subtilités.&quot;,&quot;Un œil de correcteur. Sur 80 000 mots, il en faudra pourtant deux.&quot;]" data-bonne="Bonne réponse" data-mauvaise="Pas tout à fait">
+      <p class="quiz-score-titre">Votre score</p>
+      <p class="quiz-score"><span data-quiz-score>0</span> / 8</p>
+      <p data-quiz-bilan></p>
+      <p class="quiz-fin-actions"><a href="/devis" class="bouton" data-libelle="Devis et contact">Faire relire mon texte</a> <button type="button" class="lien-fleche lien-bouton" data-quiz-recommencer>Recommencer</button></p>
+    </div>
+    <div class="quiz-pied">
+      <button type="button" class="bouton" data-quiz-suivant hidden>Question suivante</button>
+      <p class="demo">Échantillon de démonstration écrit pour la maquette : le test du site en compte 25.</p>
+    </div>
+  </div>
+</section>
+<section class="familles conteneur" id="familles">
+  <div>
+    <h2 data-anime="lignes">Cinq familles de pièges</h2>
+    <p data-anime>Le test complet passe en revue les erreurs que l&#39;on retrouve le plus souvent dans les manuscrits.</p>
+  </div>
+  <ol class="familles-liste" data-anime="cascade" data-visuel>
+    <li><span class="fam-num">1</span><strong>Participes passés</strong><span>Les pages qu&#39;il a relues.</span></li><li><span class="fam-num">2</span><strong>Homophones grammaticaux</strong><span>Leur, leurs ; quel, qu&#39;elle ; ses, ces.</span></li><li><span class="fam-num">3</span><strong>Subjonctif</strong><span>Bien qu&#39;il soit tard ; il eût fallu.</span></li><li><span class="fam-num">4</span><strong>Typographie française</strong><span>« Guillemets », espaces insécables, tirets.</span></li><li><span class="fam-num">5</span><strong>Accords délicats</strong><span>Des plus passionnants ; elles se sont serré la main.</span></li>
+  </ol>
+</section>
+<section class="fin-courte conteneur" id="fin">
+  <div class="fin-courte-carte">
+    <div>
+      <h2 data-anime="lignes">Un doute sur tout un manuscrit ?</h2>
+      <p>Un test se fait en cinq minutes. Un roman de 80 000 mots demande un correcteur.</p>
+    </div>
+    <a href="/devis" class="bouton" data-libelle="Devis et contact">Demander un devis</a>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p><img class="logo-img logo-img--pied" src="/assets/images/logo-240.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="150px" alt="La Correction" width="150" height="52" loading="lazy"></p>
+      <p>Correction de manuscrits, de mémoires et de thèses par un correcteur professionnel, humain, sans sous-traitance.</p>
+      <p><a href="mailto:contact@lacorrection.fr">contact@lacorrection.fr</a><br>Réponse personnelle sous 24 h ouvrées.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/prestations-tarifs" data-libelle="Prestations et tarifs">Prestations et tarifs</a></li><li><a href="/memoires-theses" data-libelle="Mémoires et thèses">Mémoires et thèses</a></li><li><a href="/testez-votre-niveau" data-libelle="Testez votre niveau" aria-current="page">Testez votre niveau</a></li><li><a href="/devis" data-libelle="Devis et contact">Devis et contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Bon à savoir</strong></p>
+      <ul class="pied-infos">
+        <li>France, Belgique, Suisse, Québec, Canada : tout se fait à distance, par écrit.</li>
+        <li>Carte bancaire, PayPal ou virement ; 2, 3 ou 4 fois sans frais avec Alma, de 50 à 2 000 €.</li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité · Conditions générales : à compléter</p><p>Maquette : formulaires simulés, rien n&#39;est envoyé.</p><p>© La Correction</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:contact@lacorrection.fr">Écrire</a>
+  <a href="/devis" class="bouton" data-libelle="Devis et contact">Demander un devis</a>
+</div>
+</body>
+</html>

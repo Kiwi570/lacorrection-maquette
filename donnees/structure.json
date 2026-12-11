@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "La Correction",
+  "url": "https://lacorrection-maquette.vercel.app/",
+  "email": "contact@lacorrection.fr",
+  "description": "Correction de manuscrits, de mémoires et de thèses par un correcteur professionnel.",
+  "areaServed": ["France", "Belgique", "Suisse", "Québec", "Canada"],
+  "priceRange": "dès 0,007 € par mot"
+}

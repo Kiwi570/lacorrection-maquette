@@ -1,0 +1,28 @@
+{
+  "paragraphes": [
+    [
+      "Des lettres, Léna en avait ",
+      { "faux": "reçues", "juste": "reçu", "n": 1, "regle": "Participe passé avec « en » : invariable" },
+      " des dizaines. Celle-ci, pourtant, elle la ",
+      { "faux": "relu", "juste": "relut", "n": 2, "regle": "Passé simple : elle relut" },
+      " trois fois avant de la plier en quatre. Il ",
+      { "faux": "eut", "juste": "eût", "n": 3, "regle": "Subjonctif plus-que-parfait : il eût fallu" },
+      " fallu répondre le soir même ; elle ne ",
+      { "faux": "leurs", "juste": "leur", "n": 4, "regle": "« Leur » devant un verbe : jamais de s" },
+      " avait rien promis."
+    ],
+    [
+      { "faux": "-", "juste": "—", "n": 5, "regle": "Réplique : tiret cadratin" },
+      " Tu ",
+      { "faux": "descends?", "juste": "descends ?", "n": 6, "regle": "Espace insécable avant « ? »" },
+      " cria ",
+      { "mot": "Paul", "commentaire": "Paul ou Pierre ? Au chapitre 1, le frère de Léna s'appelle Pierre." },
+      " depuis l'escalier."
+    ],
+    [
+      "Elle ne répondit pas. Dehors, la pluie s'était ",
+      { "faux": "remis", "juste": "remise", "n": 7, "regle": "Accord : la pluie s'était remise" },
+      " à tomber sur les volets, et la lettre attendait toujours, pliée, sur le coin de la table."
+    ]
+  ]
+}

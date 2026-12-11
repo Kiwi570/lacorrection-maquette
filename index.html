@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Correction : correction de manuscrits par un correcteur professionnel</title>
+<meta name="description" content="Romans, récits, mémoires et thèses relus en entier par un correcteur humain. Dès 0,007 € par mot, devis gratuit sous 24 h ouvrables, sans envoyer votre texte.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lacorrection-maquette.vercel.app/">
+<style>:root{--fond:#FBFAF7;--texte:#1C1B19;--voile-fond:#ECE7DC;--ouverture-fond:#FBFAF7;--menu-fond:#FBFAF7}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/literata-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/public-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Literata';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Literata secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FBFAF7">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Correction">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="La Correction : correction de manuscrits par un correcteur professionnel">
+<meta property="og:description" content="Romans, récits, mémoires et thèses relus en entier par un correcteur humain. Dès 0,007 € par mot, devis gratuit sous 24 h ouvrables, sans envoyer votre texte.">
+<meta property="og:url" content="https://lacorrection-maquette.vercel.app/">
+<meta property="og:image" content="https://lacorrection-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La Correction : le texte reste le vôtre">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"La Correction","url":"https://lacorrection-maquette.vercel.app/","email":"contact@lacorrection.fr","description":"Correction de manuscrits, de mémoires et de thèses par un correcteur professionnel.","areaServed":["France","Belgique","Suisse","Québec","Canada"],"priceRange":"dès 0,007 € par mot"}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="page" aria-hidden="true"><div class="voile-contenu"><img class="voile-marque" src="/assets/images/logo-240.webp" alt="" width="104" height="36"><span data-voile-libelle>Accueil</span><span class="voile-folio">‸</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <p class="ouverture-nom" data-ouverture-objet>La Co<span class="ouverture-insere">r</span>rection</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Correcteur professionnel</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="La Correction" data-libelle="Accueil" aria-current="page">
+      <img class="logo-img" src="/assets/images/logo-240.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="116px" alt="" width="116" height="40">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/prestations-tarifs" data-libelle="Prestations et tarifs">Prestations et tarifs</a></li><li><a href="/memoires-theses" data-libelle="Mémoires et thèses">Mémoires et thèses</a></li><li><a href="/testez-votre-niveau" data-libelle="Testez votre niveau">Testez votre niveau</a></li><li><a href="/devis" data-libelle="Devis et contact">Devis et contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/devis" data-libelle="Devis et contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/prestations-tarifs" class="menu-lien" data-libelle="Prestations et tarifs">Prestations et tarifs</a></li><li style="--i:2"><a href="/memoires-theses" class="menu-lien" data-libelle="Mémoires et thèses">Mémoires et thèses</a></li><li style="--i:3"><a href="/testez-votre-niveau" class="menu-lien" data-libelle="Testez votre niveau">Testez votre niveau</a></li><li style="--i:4"><a href="/devis" class="menu-lien" data-libelle="Devis et contact">Devis et contact</a></li></ul>
+  <p class="menu-contact"><a href="/devis" class="bouton" data-libelle="Devis et contact">Demander un devis</a></p>
+  <p class="menu-mail"><a href="mailto:contact@lacorrection.fr">contact@lacorrection.fr</a><br>Réponse personnelle sous 24 h ouvrées.</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouverture" id="debut" data-moment data-effet="reglette">
+  <div class="ouverture-texte">
+    <p class="surtitre masque-ecran-bas">Correcteur professionnel · romans, mémoires, thèses</p>
+    <h1 class="ouverture-titre" data-anime="gsap"><span class="o-ligne"><span>Le texte reste</span></span> <span class="o-ligne"><span><em>le vôtre.</em></span></span></h1>
+    <p class="ouverture-intro o-apparait masque-ecran-bas">Chaque faute, coquille et maladresse est reprise, ligne à ligne, par un correcteur humain. Votre voix, elle, ne bouge pas.</p>
+    <p class="ouverture-actions o-apparait">
+      <a href="/devis" class="bouton" data-libelle="Devis et contact" data-action-principale data-survol="magnetique">Demander un devis</a>
+      <a href="/prestations-tarifs" class="lien-fleche masque-ecran-bas" data-libelle="Prestations et tarifs">Voir les tarifs</a>
+    </p>
+    <p class="ouverture-info o-apparait" data-info-cle>Devis gratuit sous 24 h ouvrables, sans envoyer votre texte</p>
+  </div>
+  <div class="feuille-zone">
+    <h2 class="visuellement-cache">Une page corrigée : faites glisser la réglette</h2>
+    <div class="feuille" data-feuille data-iris-centre data-visuel>
+      <div class="feuille-etiquettes" aria-hidden="true"><span class="et-suivi">Suivi des modifications</span><span class="et-vierge">Version vierge</span></div>
+      <div class="feuille-corps">
+        <p class="feuille-chapitre">Chapitre 3</p>
+        <div class="feuille-texte" data-feuille-texte>
+          <div class="calque calque-vierge"><p>Des lettres, Léna en avait <span class="m-cor" data-n="1"><span class="m-faux">reçues</span><span class="m-juste">reçu</span></span> des dizaines. Celle-ci, pourtant, elle la <span class="m-cor" data-n="2"><span class="m-faux">relu</span><span class="m-juste">relut</span></span> trois fois avant de la plier en quatre. Il <span class="m-cor" data-n="3"><span class="m-faux">eut</span><span class="m-juste">eût</span></span> fallu répondre le soir même ; elle ne <span class="m-cor" data-n="4"><span class="m-faux">leurs</span><span class="m-juste">leur</span></span> avait rien promis.</p><p><span class="m-cor" data-n="5"><span class="m-faux">-</span><span class="m-juste">—</span></span> Tu <span class="m-cor" data-n="6"><span class="m-faux">descends?</span><span class="m-juste">descends ?</span></span> cria <span class="m-com">Paul</span> depuis l&#39;escalier.</p><p>Elle ne répondit pas. Dehors, la pluie s&#39;était <span class="m-cor" data-n="7"><span class="m-faux">remis</span><span class="m-juste">remise</span></span> à tomber sur les volets, et la lettre attendait toujours, pliée, sur le coin de la table.</p></div>
+          <div class="calque calque-suivi" aria-hidden="true" data-superpose data-typo-ignorer><p>Des lettres, Léna en avait <span class="m-cor" data-n="1" data-juste="reçu"><span class="m-faux">reçues</span><span class="m-juste">reçu</span></span> des dizaines. Celle-ci, pourtant, elle la <span class="m-cor" data-n="2" data-juste="relut"><span class="m-faux">relu</span><span class="m-juste">relut</span></span> trois fois avant de la plier en quatre. Il <span class="m-cor" data-n="3" data-juste="eût"><span class="m-faux">eut</span><span class="m-juste">eût</span></span> fallu répondre le soir même ; elle ne <span class="m-cor" data-n="4" data-juste="leur"><span class="m-faux">leurs</span><span class="m-juste">leur</span></span> avait rien promis.</p><p><span class="m-cor" data-n="5" data-juste="—"><span class="m-faux">-</span><span class="m-juste">—</span></span> Tu <span class="m-cor" data-n="6" data-juste="descends ?"><span class="m-faux">descends?</span><span class="m-juste">descends ?</span></span> cria <span class="m-com" data-com>Paul</span> depuis l&#39;escalier.</p><p>Elle ne répondit pas. Dehors, la pluie s&#39;était <span class="m-cor" data-n="7" data-juste="remise"><span class="m-faux">remis</span><span class="m-juste">remise</span></span> à tomber sur les volets, et la lettre attendait toujours, pliée, sur le coin de la table.</p></div>
+          <span class="reglette" data-reglette aria-hidden="true"></span>
+        </div>
+        <p class="feuille-folio" aria-hidden="true">— 41 —</p>
+      </div>
+      <button type="button" class="reglette-poignee" data-poignee aria-label="Réglette : flèches gauche et droite pour comparer les deux versions"><span aria-hidden="true"></span></button>
+    </div>
+    <div class="marge" data-marge>
+      <p class="marge-compte" aria-live="polite"><strong data-compte-cor>0</strong> corrections · <strong data-compte-com>0</strong> commentaire <span>sous la réglette</span></p>
+      <ol class="marge-liste">
+        <li data-marge-n="1"><span class="marge-num">1</span><span><s data-typo-ignorer>reçues</s> → reçu<br><small>Participe passé avec « en » : invariable</small></span></li><li data-marge-n="2"><span class="marge-num">2</span><span><s data-typo-ignorer>relu</s> → relut<br><small>Passé simple : elle relut</small></span></li><li data-marge-n="3"><span class="marge-num">3</span><span><s data-typo-ignorer>eut</s> → eût<br><small>Subjonctif plus-que-parfait : il eût fallu</small></span></li><li data-marge-n="4"><span class="marge-num">4</span><span><s data-typo-ignorer>leurs</s> → leur<br><small>« Leur » devant un verbe : jamais de s</small></span></li><li data-marge-n="5"><span class="marge-num">5</span><span><s data-typo-ignorer>-</s> → —<br><small>Réplique : tiret cadratin</small></span></li><li data-marge-n="6"><span class="marge-num">6</span><span><s data-typo-ignorer>descends?</s> → descends ?<br><small>Espace insécable avant « ? »</small></span></li><li class="marge-com" data-marge-com><span class="marge-num" aria-hidden="true">✎</span>Paul ou Pierre ? Au chapitre 1, le frère de Léna s&#39;appelle Pierre.</li><li data-marge-n="7"><span class="marge-num">7</span><span><s data-typo-ignorer>remis</s> → remise<br><small>Accord : la pluie s&#39;était remise</small></span></li>
+      </ol>
+      <p class="marge-legende">Vous recevez les deux fichiers : le suivi (corrections en rouge, commentaires en jaune) et la version vierge, prête à envoyer. <span class="demo">Extrait de démonstration, écrit pour la maquette.</span></p>
+    </div>
+  </div>
+</section>
+<section class="sommaire conteneur" id="prestations">
+  <div class="sommaire-tete">
+    <h2 data-anime="lignes">Cinq prestations, un seul niveau d&#39;exigence</h2>
+    <p data-anime>Chaque prestation se commande seule. Le prix du devis dépend du volume : la grille est dégressive.</p>
+  </div>
+  <ol class="sommaire-liste" data-visuel data-effet="points-de-conduite">
+    <li style="--i:0">
+      <a href="/prestations-tarifs#correction" data-libelle="Prestations et tarifs">
+        <span class="sl-num" aria-hidden="true">I</span>
+        <span class="sl-nom"><strong>Correction approfondie</strong><small>Orthographe, grammaire, syntaxe, ponctuation, typographie et cohérence.</small></span>
+        <span class="sl-points" aria-hidden="true"></span>
+        <span class="sl-prix" data-prix>dès 0,007 €<small>par mot</small></span>
+      </a>
+    </li><li style="--i:1">
+      <a href="/prestations-tarifs#style" data-libelle="Prestations et tarifs">
+        <span class="sl-num" aria-hidden="true">II</span>
+        <span class="sl-nom"><strong>Amélioration stylistique</strong><small>La correction, plus le rythme, les répétitions et les tournures lourdes.</small></span>
+        <span class="sl-points" aria-hidden="true"></span>
+        <span class="sl-prix" data-prix>dès 0,013 €<small>par mot</small></span>
+      </a>
+    </li><li style="--i:2">
+      <a href="/prestations-tarifs#mise-en-page" data-libelle="Prestations et tarifs">
+        <span class="sl-num" aria-hidden="true">III</span>
+        <span class="sl-nom"><strong>Mise en page</strong><small>Marges, titres, page de garde, table des matières, pagination.</small></span>
+        <span class="sl-points" aria-hidden="true"></span>
+        <span class="sl-prix" data-prix>45 €<small>85 € avec l&#39;EPUB</small></span>
+      </a>
+    </li><li style="--i:3">
+      <a href="/prestations-tarifs#resume" data-libelle="Prestations et tarifs">
+        <span class="sl-num" aria-hidden="true">IV</span>
+        <span class="sl-nom"><strong>Résumé narratif</strong><small>200 à 400 mots pour un éditeur ou une quatrième de couverture.</small></span>
+        <span class="sl-points" aria-hidden="true"></span>
+        <span class="sl-prix" data-prix>45 €<small>le résumé</small></span>
+      </a>
+    </li><li style="--i:4">
+      <a href="/prestations-tarifs#compte-rendu" data-libelle="Prestations et tarifs">
+        <span class="sl-num" aria-hidden="true">V</span>
+        <span class="sl-nom"><strong>Compte rendu éditorial</strong><small>Intrigue, rythme, personnages, cohérence : forces et axes d&#39;amélioration.</small></span>
+        <span class="sl-points" aria-hidden="true"></span>
+        <span class="sl-prix" data-prix>95 €<small>le compte rendu</small></span>
+      </a>
+    </li>
+  </ol>
+  <p class="sommaire-pied" data-anime><span>Frais de dossier : 10 € par commande.</span> <a href="/prestations-tarifs" class="lien-fleche" data-libelle="Prestations et tarifs">Le détail des prestations</a></p>
+</section>
+<section class="humain" id="correcteur">
+  <figure class="media humain-media" data-grok data-anime="rideau" style="--cadrage:45% 60%">
+  <picture>
+    <img src="/assets/images/grok/bureau-correcteur-1008.webp" srcset="/assets/images/grok/bureau-correcteur-480.webp 480w, /assets/images/grok/bureau-correcteur-800.webp 800w, /assets/images/grok/bureau-correcteur-1008.webp 1008w" sizes="(max-width: 760px) 100vw, 42vw" alt="Bureau du correcteur : un manuscrit imprimé annoté au crayon rouge" width="1008" height="1260" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="humain-texte">
+    <h2 class="humain-titre" data-effet="rature"><span class="ht-l">Relu par un correcteur,</span> <span class="ht-l">pas par un <span class="rature" data-rature>logiciel</span>.</span></h2>
+    <p data-anime>Chaque texte est relu en entier par Florian Lebel, correcteur indépendant, membre de l&#39;Association des correcteurs et correctrices de langue française. Un outil repère une coquille ; un correcteur comprend une phrase, son intention, et sa cohérence d&#39;un chapitre à l&#39;autre.</p>
+    <ul class="coches" data-anime="cascade">
+      <li>Pas de sous-traitance, pas d&#39;intelligence artificielle.</li>
+      <li>Typographie selon les usages de l&#39;Imprimerie nationale.</li>
+      <li>Graphie traditionnelle par défaut, rectifiée sur demande.</li>
+      <li>Votre texte n&#39;est lu que par lui, puis détruit six mois après la relecture.</li>
+    </ul>
+  </div>
+</section>
+<section class="methode conteneur" id="methode">
+  <div class="methode-tete">
+    <h2 data-anime="lignes">De la première ligne au fichier corrigé</h2>
+    <p data-anime>Quatre temps, et rien n&#39;est engagé avant votre accord.</p>
+  </div>
+  <ol class="etapes" data-effet="cercles" data-visuel>
+    <li class="etape">
+      <span class="etape-num"><span>1</span><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M33 7c-14 0-26 10-26 25 0 14 11 25 25 25 15 0 25-11 25-25 0-12-8-22-20-24-6-1-12 1-16 4"/></svg></span>
+      <h3>Vous décrivez votre projet</h3>
+      <p>Nature du texte, nombre de mots, niveau de correction, échéance : un formulaire ou un e-mail suffit, sans envoyer le texte.</p>
+    </li><li class="etape">
+      <span class="etape-num"><span>2</span><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M33 7c-14 0-26 10-26 25 0 14 11 25 25 25 15 0 25-11 25-25 0-12-8-22-20-24-6-1-12 1-16 4"/></svg></span>
+      <h3>Le devis arrive sous 24 h</h3>
+      <p>Après lecture d&#39;un extrait : tarif exact, délai, prestations incluses. Rien n&#39;est engagé avant votre accord.</p>
+    </li><li class="etape">
+      <span class="etape-num"><span>3</span><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M33 7c-14 0-26 10-26 25 0 14 11 25 25 25 15 0 25-11 25-25 0-12-8-22-20-24-6-1-12 1-16 4"/></svg></span>
+      <h3>Le texte est corrigé en entier</h3>
+      <p>Chaque phrase, du premier au dernier mot, avec le suivi des modifications dans Word.</p>
+    </li><li class="etape">
+      <span class="etape-num"><span>4</span><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M33 7c-14 0-26 10-26 25 0 14 11 25 25 25 15 0 25-11 25-25 0-12-8-22-20-24-6-1-12 1-16 4"/></svg></span>
+      <h3>Vous recevez deux fichiers</h3>
+      <p>Le suivi (corrections en rouge, commentaires en jaune) et la version vierge. Vos questions restent les bienvenues après la livraison.</p>
+    </li>
+  </ol>
+</section>
+<section class="chiffres-devis fond-papier" id="devis-chiffres">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Le devis, sans engagement</h2>
+    <ul class="chiffres-liste" data-anime="cascade" data-visuel>
+      <li><strong>0,007 €</strong><span>par mot, tarif de départ de la correction approfondie, dégressif selon le volume</span></li>
+      <li><strong><span data-compteur="24">24</span> h</strong><span>ouvrables pour recevoir le devis, une fois le projet décrit</span></li>
+      <li><strong>2, 3 ou 4 fois</strong><span>sans frais avec Alma, de 50 à 2 000 €</span></li>
+      <li class="chiffre-feuille" data-effet="feuille-envolee"><strong>0 page</strong><span>à envoyer pour le demander : la description du projet suffit</span><i class="feuille-mini" aria-hidden="true"></i></li>
+    </ul>
+    <p data-anime><a href="/devis" class="bouton" data-libelle="Devis et contact">Décrire mon projet</a></p>
+  </div>
+</section>
+<section class="avis conteneur" id="avis">
+  <figure class="avis-citation" data-effet="guillemets">
+    <blockquote><span class="gu gu-o" aria-hidden="true">«</span><p>Un grand merci pour votre travail pointu de correction et amélioration, ainsi que la mise en page soignée.</p><span class="gu gu-f" aria-hidden="true">»</span></blockquote>
+    <figcaption>Claire P., autrice d&#39;un roman, décembre 2026</figcaption>
+  </figure>
+  <ul class="avis-chiffres" data-anime="cascade" data-visuel>
+    <li><strong>4,9/5</strong><span>sur Trustpilot</span></li>
+    <li><strong>plus de 1 000</strong><span>auteurs et étudiants accompagnés</span></li>
+  </ul>
+</section>
+<section class="bande-memoires" id="memoires">
+  <figure class="media bande-media" data-grok data-fx="parallaxe" style="--cadrage:62% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/memoires-bandeau-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/memoires-bandeau-1280.webp" srcset="/assets/images/grok/memoires-bandeau-640.webp 640w, /assets/images/grok/memoires-bandeau-1280.webp 1280w, /assets/images/grok/memoires-bandeau-1920.webp 1920w" sizes="100vw" alt="Mémoires reliés empilés sur une table de lecture" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="bande-carte">
+    <p class="surtitre">Mémoires, thèses, TFE</p>
+    <h2 data-anime="lignes">La forme, sans toucher au fond.</h2>
+    <p data-anime>Orthographe, typographie et mise en page selon les normes de votre établissement. Vos idées et vos résultats restent intacts. Environ 2 à 3 semaines pour un mémoire.</p>
+    <p data-anime><a href="/memoires-theses" class="bouton bouton--contour" data-libelle="Mémoires et thèses">Mémoires et thèses</a></p>
+  </div>
+</section>
+<section class="mini-test conteneur" id="test">
+  <div class="mini-test-tete">
+    <h2 data-anime="lignes">Et vous, vous l&#39;auriez vue ?</h2>
+    <p data-anime>Une des 25 questions du test d&#39;orthographe.</p>
+  </div>
+  <div class="mini-test-carte" data-mini-test data-anime data-effet="mini-test" data-visuel data-bon="Bien vu : « relevé »." data-rate="Raté : c&#39;est « relevé ».">
+    <p class="mt-phrase">Des fautes, il en a <span class="mt-trou" data-mt-trou>…</span> des dizaines dans ce chapitre.</p>
+    <div class="mt-choix">
+      <button type="button" class="choix" data-mt-choix="bon">relevé</button>
+      <button type="button" class="choix" data-mt-choix="faux">relevées</button>
+    </div>
+    <p class="mt-reponse" data-mt-reponse aria-live="polite" hidden><strong data-mt-verdict></strong> Avec le pronom « en », le participe passé conjugué avec « avoir » reste en général invariable.</p>
+    <p><a href="/testez-votre-niveau" class="lien-fleche" data-libelle="Testez votre niveau">Faire le test</a></p>
+  </div>
+</section>
+<section class="faq-courte conteneur" id="questions">
+  <h2 data-anime="lignes">Questions fréquentes</h2>
+  <div class="faq-liste" data-anime="cascade">
+    <details class="faq-item"><summary>Quel est le rôle du correcteur ?</summary><p>Il reprend l&#39;orthographe, la grammaire, la syntaxe, la ponctuation et la typographie, vérifie les noms propres et la cohérence du texte, et vous signale ce qui demande votre avis. Il ne réécrit pas votre texte sans votre accord.</p></details><details class="faq-item"><summary>Mon texte reste-t-il confidentiel ?</summary><p>Oui. Seul le correcteur y accède, sans transmission à un tiers. Le document est conservé six mois après la relecture, puis détruit ; vous pouvez demander sa suppression plus tôt. Une demande abandonnée ou restée sans réponse 48 heures est détruite aussi.</p></details><details class="faq-item"><summary>Un correcteur humain, plutôt qu&#39;une IA ?</summary><p>Un outil repère les coquilles évidentes. Il comprend mal les nuances, le style et l&#39;intention d&#39;un auteur. Ici, chaque texte est lu en entier par une personne, sans outil automatisé à sa place.</p></details><details class="faq-item"><summary>Quels sont les délais ?</summary><p>Environ 4 à 6 semaines pour un manuscrit de 60 000 à 80 000 mots, 2 à 3 semaines pour un mémoire. Un traitement prioritaire est possible si vous précisez une échéance.</p></details>
+  </div>
+  <p data-anime><a href="/prestations-tarifs#questions" class="lien-fleche" data-libelle="Prestations et tarifs">Toutes les questions</a></p>
+</section>
+<section class="fin fond-nuit" id="fin">
+  <figure class="media fin-media" data-grok data-fx="zoom" style="--cadrage:70% 55%;--cadrage-mobile:72% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/appel-nuit-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/appel-nuit-1280.webp" srcset="/assets/images/grok/appel-nuit-640.webp 640w, /assets/images/grok/appel-nuit-1280.webp 1280w, /assets/images/grok/appel-nuit-1920.webp 1920w" sizes="100vw" alt="Un manuscrit terminé, noué d&#39;un ruban rouge, sous une lampe de bureau" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="fin-texte conteneur">
+    <h2 class="fin-titre" data-effet="soulignement"><span>Votre manuscrit mérite une correction</span> <span class="souligne">à la hauteur de votre travail d&#39;écriture.</span></h2>
+    <p data-anime>Décrivez votre projet : le devis arrive sous 24 h ouvrables.</p>
+    <p data-anime class="fin-actions"><a href="/devis" class="bouton" data-libelle="Devis et contact">Demander un devis</a> <a class="fin-mail" href="mailto:contact@lacorrection.fr">contact@lacorrection.fr</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p><img class="logo-img logo-img--pied" src="/assets/images/logo-240.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="150px" alt="La Correction" width="150" height="52" loading="lazy"></p>
+      <p>Correction de manuscrits, de mémoires et de thèses par un correcteur professionnel, humain, sans sous-traitance.</p>
+      <p><a href="mailto:contact@lacorrection.fr">contact@lacorrection.fr</a><br>Réponse personnelle sous 24 h ouvrées.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/prestations-tarifs" data-libelle="Prestations et tarifs">Prestations et tarifs</a></li><li><a href="/memoires-theses" data-libelle="Mémoires et thèses">Mémoires et thèses</a></li><li><a href="/testez-votre-niveau" data-libelle="Testez votre niveau">Testez votre niveau</a></li><li><a href="/devis" data-libelle="Devis et contact">Devis et contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Bon à savoir</strong></p>
+      <ul class="pied-infos">
+        <li>France, Belgique, Suisse, Québec, Canada : tout se fait à distance, par écrit.</li>
+        <li>Carte bancaire, PayPal ou virement ; 2, 3 ou 4 fois sans frais avec Alma, de 50 à 2 000 €.</li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité · Conditions générales : à compléter</p><p>Maquette : formulaires simulés, rien n&#39;est envoyé.</p><p>© La Correction</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:contact@lacorrection.fr">Écrire</a>
+  <a href="/devis" class="bouton" data-libelle="Devis et contact">Demander un devis</a>
+</div>
+</body>
+</html>

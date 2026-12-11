@@ -1,0 +1,32 @@
+{
+  "siteActuel": "www.lacorrection.fr",
+  "pagesTypes": [
+    "/",
+    "/prestations-tarifs",
+    "/memoires-theses",
+    "/testez-votre-niveau",
+    "/devis"
+  ],
+  "effets": [
+    "reglette",
+    "points-de-conduite",
+    "rature",
+    "cercles",
+    "feuille-envolee",
+    "guillemets",
+    "mini-test",
+    "soulignement",
+    "bandeau",
+    "deux-fichiers",
+    "pose",
+    "page-de-garde",
+    "quiz",
+    "pli"
+  ],
+  "lieuxReels": [],
+  "momentGestes": [
+    ".calque-vierge .m-cor[data-n='2']",
+    ".calque-vierge .m-cor[data-n='7']",
+    ".feuille-folio"
+  ]
+}

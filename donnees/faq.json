@@ -1,0 +1,15 @@
+[
+  { "accueil": true, "q": "Quel est le rôle du correcteur ?", "r": "Il reprend l'orthographe, la grammaire, la syntaxe, la ponctuation et la typographie, vérifie les noms propres et la cohérence du texte, et vous signale ce qui demande votre avis. Il ne réécrit pas votre texte sans votre accord." },
+  { "accueil": true, "q": "Mon texte reste-t-il confidentiel ?", "r": "Oui. Seul le correcteur y accède, sans transmission à un tiers. Le document est conservé six mois après la relecture, puis détruit ; vous pouvez demander sa suppression plus tôt. Une demande abandonnée ou restée sans réponse 48 heures est détruite aussi." },
+  { "accueil": true, "q": "Un correcteur humain, plutôt qu'une IA ?", "r": "Un outil repère les coquilles évidentes. Il comprend mal les nuances, le style et l'intention d'un auteur. Ici, chaque texte est lu en entier par une personne, sans outil automatisé à sa place." },
+  { "accueil": true, "q": "Quels sont les délais ?", "r": "Environ 4 à 6 semaines pour un manuscrit de 60 000 à 80 000 mots, 2 à 3 semaines pour un mémoire. Un traitement prioritaire est possible si vous précisez une échéance." },
+  { "q": "Quels documents corrigez-vous ?", "r": "Tout texte en français : manuscrit, roman, mémoire, thèse, CV, lettre de motivation, contenu web, document technique." },
+  { "q": "Comment se calcule le tarif ?", "r": "Sur devis : la correction approfondie part de 0,007 € par mot, avec l'amélioration stylistique de 0,013 € par mot, selon une grille dégressive. S'y ajoutent 10 € de frais de dossier par commande." },
+  { "q": "Comment se passe le règlement ?", "r": "Par un lien sécurisé après validation du devis, en carte bancaire ou PayPal ; le virement est possible sur demande. Le paiement intervient avant le début de la prestation." },
+  { "q": "Puis-je payer en plusieurs fois ?", "r": "Oui, en 2, 3 ou 4 fois sans frais avec Alma, pour une commande de 50 à 2 000 €." },
+  { "q": "Verrai-je ce qui a été corrigé ?", "r": "Oui : un fichier de suivi montre chaque correction en rouge, avec des commentaires en jaune pour les points à vérifier, et une version sans annotation l'accompagne." },
+  { "q": "L'amélioration stylistique dénature-t-elle le texte ?", "r": "Non : le sens et le style d'origine sont conservés. Les interventions portent sur le vocabulaire, la longueur des phrases et les tournures, et chacune reste visible." },
+  { "q": "Appliquez-vous la réforme de l'orthographe ?", "r": "La graphie traditionnelle est appliquée par défaut. La graphie rectifiée l'est si vous le demandez expressément." },
+  { "q": "Corrigez-vous les textes techniques ou scientifiques ?", "r": "Oui. Les termes rares ou techniques sont vérifiés." },
+  { "q": "Êtes-vous disponible après la livraison ?", "r": "Oui : le correcteur répond à vos questions après la livraison, et des modifications de mise en page peuvent encore être demandées." }
+]

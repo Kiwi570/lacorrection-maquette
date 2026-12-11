@@ -1,0 +1,161 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "fichiers de travail à la racine",
+      "detail": "test-orthographe.html : à ranger dans _suivi/ (jamais mis en ligne ni audité)",
+      "etape": "fichiers",
+      "lieux": [
+        ""
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "devis.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "config.json : page type introuvable",
+      "detail": "/test-orthographe",
+      "etape": "fichiers",
+      "lieux": [
+        ""
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "mesures / 1366×768 normal",
+      "raison": "browserContext.close: Protocol error (Target.disposeBrowserContext): Failed to find context with id 931FD6C5D101B1972A189CCD77496C3E",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 844×390 normal",
+      "raison": "browserContext.close: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 390×844 normal",
+      "raison": "browserContext.close: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 390×844 sansWebgl",
+      "raison": "browserContext.close: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 390×844 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "mesures / 320×568 sansJs",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mesures"
+    },
+    {
+      "controle": "film de l'ouverture / 1366×768",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de la transition depuis / 1366×768",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de l'ouverture / 390×844",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "film de la transition depuis / 390×844",
+      "raison": "browser.newContext: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "films"
+    },
+    {
+      "controle": "bords de l’écran / 1366×768",
+      "raison": "page.evaluate: Target page, context or browser has been closed (3 tentatives)",
+      "etape": "bords"
+    },
+    {
+      "controle": "parcours:intro",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "parcours"
+    },
+    {
+      "controle": "parcours:menu",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "parcours"
+    },
+    {
+      "controle": "parcours:liens",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "parcours"
+    },
+    {
+      "controle": "parcours:hauteur",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "parcours"
+    },
+    {
+      "controle": "ecran",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "ecran"
+    },
+    {
+      "controle": "fluidite",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "fluidite"
+    },
+    {
+      "controle": "mouvement",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mouvement"
+    },
+    {
+      "controle": "vitesse",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "vitesse"
+    },
+    {
+      "controle": "captures",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "captures"
+    },
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "objet d’ouverture": 4,
+    "intro vers l’objet": 1,
+    "moment de l’accueil": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 6 étape(s) notée(s), 33 min de travail pour 35 min de budget, 5 min d’attente de l’utilisateur.",
+    "Audit rapide : étapes lourdes sur /.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Balayage des largeurs : non fait en audit rapide.",
+    "Bords de l’écran : 0 images d’intro, 0 de voile et 0 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux."
+  ],
+  "grille": []
+}

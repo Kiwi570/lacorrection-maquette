@@ -1,0 +1,14 @@
+{
+ "id": "20261211-140437-rapide-cible",
+ "date": "2026-12-11T13:08:49.001Z",
+ "date_locale": "2026-12-11T14:08:49+01:00",
+ "niveau": "rapide",
+ "pages": "/,/prestations-tarifs,/memoires-theses,/test-orthographe,/devis,/404",
+ "etapes": "toutes",
+ "version": "1",
+ "echecs": 6,
+ "aRegarder": 32,
+ "nonLances": 10,
+ "manquants": 9,
+ "statut": "échecs"
+}

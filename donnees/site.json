@@ -1,0 +1,15 @@
+{
+  "nom": "La Correction",
+  "adresse": "https://lacorrection-maquette.vercel.app",
+  "siteActuel": "www.lacorrection.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "prestations", "memoires", "test", "devis"],
+  "actionEntete": { "page": "devis" },
+  "couleurs": { "fond": "#FBFAF7", "texte": "#1C1B19", "voile": "#ECE7DC", "ouverture": "#FBFAF7", "menu": "#FBFAF7", "theme": "#FBFAF7" },
+  "formeVoile": "page",
+  "contact": { "email": "contact@lacorrection.fr", "reponse": "sous 24 h ouvrées", "zone": "France, Belgique, Suisse, Québec, Canada" },
+  "polices": ["/assets/fonts/literata-normal.woff2", "/assets/fonts/public-sans-400.woff2"],
+  "imagePartage": "bureau-correcteur-800.webp",
+  "curseur": false
+}

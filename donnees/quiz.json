@@ -1,0 +1,18 @@
+[
+  { "avant": "Des fautes, il en a", "apres": "des dizaines dans ce chapitre.", "choix": ["relevé", "relevées"], "bon": 0, "famille": "Participes passés",
+    "explication": "Avec le pronom « en », le participe passé conjugué avec « avoir » reste en général invariable : il en a relevé." },
+  { "avant": "Il", "apres": "fallu prévenir l'éditeur plus tôt.", "choix": ["eut", "eût"], "bon": 1, "famille": "Subjonctif",
+    "explication": "Au sens de « il aurait fallu », on emploie le subjonctif plus-que-parfait, avec un accent circonflexe : il eût fallu." },
+  { "avant": "Mes éditeurs ? Je", "apres": "ai envoyé le manuscrit hier.", "choix": ["leur", "leurs"], "bon": 0, "famille": "Homophones grammaticaux",
+    "explication": "Devant un verbe, « leur » est un pronom personnel : il ne prend jamais de s." },
+  { "avant": "Laquelle de ces répliques respecte l'usage français ?", "apres": "", "choix": ["— Tu viens?", "— Tu viens ?"], "bon": 1, "famille": "Typographie",
+    "explication": "En français, une espace insécable précède le point d'interrogation, le point d'exclamation, le deux-points et le point-virgule." },
+  { "avant": "Quoi qu'il", "apres": ", le texte partira lundi.", "choix": ["arrive", "arrivera"], "bon": 0, "famille": "Subjonctif",
+    "explication": "« Quoi que » se construit avec le subjonctif : quoi qu'il arrive." },
+  { "avant": "Elles se sont", "apres": "la main.", "choix": ["serré", "serrées"], "bon": 0, "famille": "Accords délicats",
+    "explication": "« Se » est ici complément indirect (serrer la main à quelqu'un) et le complément direct, « la main », vient après le verbe : pas d'accord." },
+  { "avant": "Ces deux romans sont des plus", "apres": ".", "choix": ["passionnant", "passionnants"], "bon": 1, "famille": "Accords délicats",
+    "explication": "« Des plus » signifie « parmi les plus » : l'adjectif qui suit se met au pluriel." },
+  { "avant": "Les lettres qu'elle a", "apres": "sont restées dans le tiroir.", "choix": ["écrit", "écrites"], "bon": 1, "famille": "Participes passés",
+    "explication": "Avec « avoir », le participe passé s'accorde avec le complément direct placé avant lui : « qu' », mis pour « les lettres »." }
+]

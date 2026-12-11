@@ -1,0 +1,78 @@
+[
+  {
+    "id": "correction",
+    "nom": "Correction approfondie",
+    "court": "Orthographe, grammaire, syntaxe, ponctuation, typographie et cohérence.",
+    "prix": "dès 0,007 €",
+    "unite": "par mot",
+    "texte": "Chaque faute, coquille et maladresse traquée, pour un texte conforme aux normes éditoriales françaises.",
+    "liste": [
+      "Orthographe, grammaire, syntaxe, ponctuation",
+      "Typographie : guillemets, espaces insécables, tirets de dialogue",
+      "Cohérence interne : prénoms, chronologie, niveaux de langue, tutoiement et vouvoiement"
+    ],
+    "livrable": "Deux fichiers Word : le suivi des modifications et la version vierge.",
+    "image": "grok/bureau-correcteur",
+    "alt": "Un manuscrit imprimé annoté au crayon rouge, sur le bureau du correcteur"
+  },
+  {
+    "id": "style",
+    "nom": "Amélioration stylistique",
+    "court": "La correction, plus le rythme, les répétitions et les tournures lourdes.",
+    "prix": "dès 0,013 €",
+    "unite": "par mot",
+    "texte": "Tout ce que fait la correction approfondie, plus un travail sur la fluidité, le rythme et la précision, dans le respect de votre voix. Elle n'est engagée qu'avec votre accord.",
+    "liste": [
+      "Répétitions et tournures lourdes",
+      "Formulations maladroites",
+      "Verbes ternes et adverbes superflus",
+      "Pour un envoi à un éditeur ou une autoédition soignée"
+    ],
+    "livrable": "Les mêmes deux fichiers : chaque reformulation reste visible et réversible.",
+    "image": "grok/prestation-style",
+    "alt": "Un stylo-plume posé sur un brouillon, une ligne barrée en rouge"
+  },
+  {
+    "id": "mise-en-page",
+    "nom": "Mise en page",
+    "court": "Marges, titres, page de garde, table des matières, pagination.",
+    "prix": "45 €",
+    "unite": "85 € avec l'EPUB",
+    "texte": "La structure et la mise en forme selon les usages éditoriaux ou universitaires. Elle s'ajoute à une correction, une fois le texte arrêté.",
+    "liste": [
+      "Marges, alinéas et titres",
+      "Page de garde, table des matières, pagination",
+      "Option EPUB pour Amazon KDP, Kobo ou Apple Books"
+    ],
+    "livrable": "Un fichier Word prêt pour l'éditeur, l'impression ou l'autoédition ; l'EPUB en option.",
+    "image": "grok/prestation-epub",
+    "alt": "Une épreuve mise en page à côté d'une liseuse"
+  },
+  {
+    "id": "resume",
+    "nom": "Résumé narratif",
+    "court": "200 à 400 mots pour un éditeur ou une quatrième de couverture.",
+    "prix": "45 €",
+    "unite": "le résumé",
+    "texte": "Une synthèse fidèle de votre manuscrit, pour une soumission éditoriale ou une quatrième de couverture : style fluide, ton juste, intrigue préservée.",
+    "liste": [
+      "De 200 à 400 mots",
+      "Remis à part de la correction"
+    ],
+    "livrable": "Un texte à part, prêt à joindre à votre envoi."
+  },
+  {
+    "id": "compte-rendu",
+    "nom": "Compte rendu éditorial",
+    "court": "Intrigue, rythme, personnages, cohérence : forces et axes d'amélioration.",
+    "prix": "95 €",
+    "unite": "le compte rendu",
+    "texte": "Une analyse structurée et argumentée de votre manuscrit. Chaque observation renvoie au passage concerné.",
+    "liste": [
+      "Intrigue, narration, rythme",
+      "Personnages et cohérence",
+      "Forces, axes d'amélioration, faiblesses"
+    ],
+    "livrable": "Un document à part, remis avec ou sans correction."
+  }
+]

@@ -1,0 +1,373 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "English version",
+    "actionEntete": "Demander un devis",
+    "ecrire": "Écrire",
+    "reponse": "Réponse personnelle sous 24 h ouvrées.",
+    "sommaire": "Sommaire",
+    "bonASavoir": "Bon à savoir",
+    "zone": "France, Belgique, Suisse, Québec, Canada : tout se fait à distance, par écrit.",
+    "paiement": "Carte bancaire, PayPal ou virement ; 2, 3 ou 4 fois sans frais avec Alma, de 50 à 2 000 €.",
+    "piedPhrase": "Correction de manuscrits, de mémoires et de thèses par un correcteur professionnel, humain, sans sous-traitance.",
+    "retourHaut": "Retour en haut",
+    "legal": "Mentions légales · Politique de confidentialité · Conditions générales : à compléter",
+    "maquette": "Maquette : formulaires simulés, rien n'est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Correcteur professionnel",
+    "demo": "Extrait de démonstration"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "La Correction : correction de manuscrits par un correcteur professionnel",
+      "description": "Romans, récits, mémoires et thèses relus en entier par un correcteur humain. Dès 0,007 € par mot, devis gratuit sous 24 h ouvrables, sans envoyer votre texte.",
+      "nav": "Accueil",
+      "partageAlt": "La Correction : le texte reste le vôtre",
+      "accroche": "Le texte reste le vôtre."
+    },
+    "prestations": {
+      "titre": "Prestations et tarifs : La Correction",
+      "description": "Correction approfondie dès 0,007 € par mot, amélioration stylistique dès 0,013 €, mise en page 45 € (85 € avec l'EPUB), résumé 45 €, compte rendu 95 €.",
+      "nav": "Prestations et tarifs",
+      "partageAlt": "Les cinq prestations de La Correction et leurs prix",
+      "accroche": "Cinq prestations, un seul niveau d'exigence"
+    },
+    "memoires": {
+      "titre": "Correction de mémoires et de thèses : La Correction",
+      "description": "Mémoires de master, thèses, TFE, mémoires infirmiers, rapports de stage : orthographe, typographie et mise en page, sans toucher au fond. Environ 2 à 3 semaines.",
+      "nav": "Mémoires et thèses",
+      "partageAlt": "Correction de mémoires et de thèses",
+      "accroche": "La forme, sans toucher au fond"
+    },
+    "test": {
+      "titre": "Testez votre niveau d'orthographe : La Correction",
+      "description": "Huit questions tirées des fautes les plus fréquentes des manuscrits, avec une explication après chaque réponse.",
+      "nav": "Testez votre niveau",
+      "partageAlt": "Test d'orthographe de La Correction",
+      "accroche": "Testez votre niveau"
+    },
+    "devis": {
+      "titre": "Demander un devis : La Correction",
+      "description": "Décrivez votre texte en quatre étapes : devis gratuit et sans engagement sous 24 h ouvrables, sans envoyer votre texte.",
+      "nav": "Devis et contact",
+      "partageAlt": "Demander un devis à La Correction",
+      "accroche": "Demander un devis"
+    },
+    "404": {
+      "titre": "Coquille ! Page introuvable : La Correction",
+      "description": "Cette page a sauté à la relecture.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Coquille !"
+    }
+  },
+  "accueil": {
+    "ouverture": {
+      "surtitre": "Correcteur professionnel · romans, mémoires, thèses",
+      "titre1": "Le texte reste",
+      "titre2": "le vôtre.",
+      "texte": "Chaque faute, coquille et maladresse est reprise, ligne à ligne, par un correcteur humain. Votre voix, elle, ne bouge pas.",
+      "action": "Demander un devis",
+      "action2": "Voir les tarifs",
+      "info": "Devis gratuit sous 24 h ouvrables, sans envoyer votre texte"
+    },
+    "moment": {
+      "titre": "Une page corrigée : faites glisser la réglette",
+      "suivi": "Suivi des modifications",
+      "vierge": "Version vierge",
+      "poignee": "Réglette : flèches gauche et droite pour comparer les deux versions",
+      "compte": "sous la réglette",
+      "corrections": "corrections",
+      "commentaire": "commentaire",
+      "chapitre": "Chapitre 3",
+      "folio": "— 41 —",
+      "legende": "Vous recevez les deux fichiers : le suivi (corrections en rouge, commentaires en jaune) et la version vierge, prête à envoyer.",
+      "note": "Extrait de démonstration, écrit pour la maquette."
+    },
+    "sommaire": {
+      "titre": "Cinq prestations, un seul niveau d'exigence",
+      "texte": "Chaque prestation se commande seule. Le prix du devis dépend du volume : la grille est dégressive.",
+      "frais": "Frais de dossier : 10 € par commande.",
+      "lien": "Le détail des prestations"
+    },
+    "humain": {
+      "titre1": "Relu par un correcteur,",
+      "titre2": "pas par un",
+      "texte": "Chaque texte est relu en entier par Florian Lebel, correcteur indépendant, membre de l'Association des correcteurs et correctrices de langue française. Un outil repère une coquille ; un correcteur comprend une phrase, son intention, et sa cohérence d'un chapitre à l'autre.",
+      "p1": "Pas de sous-traitance, pas d'intelligence artificielle.",
+      "p2": "Typographie selon les usages de l'Imprimerie nationale.",
+      "p3": "Graphie traditionnelle par défaut, rectifiée sur demande.",
+      "p4": "Votre texte n'est lu que par lui, puis détruit six mois après la relecture.",
+      "alt": "Bureau du correcteur : un manuscrit imprimé annoté au crayon rouge",
+      "titre3": "logiciel"
+    },
+    "methode": {
+      "titre": "De la première ligne au fichier corrigé",
+      "texte": "Quatre temps, et rien n'est engagé avant votre accord."
+    },
+    "devis": {
+      "titre": "Le devis, sans engagement",
+      "c1": "0,007 €",
+      "c1l": "par mot, tarif de départ de la correction approfondie, dégressif selon le volume",
+      "c2": "24 h",
+      "c2l": "ouvrables pour recevoir le devis, une fois le projet décrit",
+      "c3": "2, 3 ou 4 fois",
+      "c3l": "sans frais avec Alma, de 50 à 2 000 €",
+      "c4": "0 page",
+      "c4l": "à envoyer pour le demander : la description du projet suffit",
+      "action": "Décrire mon projet"
+    },
+    "avis": {
+      "citation": "Un grand merci pour votre travail pointu de correction et amélioration, ainsi que la mise en page soignée.",
+      "auteur": "Claire P., autrice d'un roman",
+      "date": "décembre 2026",
+      "note": "4,9/5",
+      "noteLegende": "sur Trustpilot",
+      "auteurs": "plus de 1 000",
+      "auteursLegende": "auteurs et étudiants accompagnés"
+    },
+    "memoires": {
+      "surtitre": "Mémoires, thèses, TFE",
+      "titre": "La forme, sans toucher au fond.",
+      "texte": "Orthographe, typographie et mise en page selon les normes de votre établissement. Vos idées et vos résultats restent intacts. Environ 2 à 3 semaines pour un mémoire.",
+      "lien": "Mémoires et thèses",
+      "alt": "Mémoires reliés empilés sur une table de lecture"
+    },
+    "test": {
+      "titre": "Et vous, vous l'auriez vue ?",
+      "texte": "Une des 25 questions du test d'orthographe.",
+      "phrase1": "Des fautes, il en a",
+      "phrase2": "des dizaines dans ce chapitre.",
+      "choix1": "relevé",
+      "choix2": "relevées",
+      "bon": "Bien vu : « relevé ».",
+      "rate": "Raté : c'est « relevé ».",
+      "explication": "Avec le pronom « en », le participe passé conjugué avec « avoir » reste en général invariable.",
+      "lien": "Faire le test"
+    },
+    "faq": {
+      "titre": "Questions fréquentes",
+      "lien": "Toutes les questions"
+    },
+    "fin": {
+      "titre1": "Votre manuscrit mérite une correction",
+      "titre2": "à la hauteur de votre travail d'écriture.",
+      "texte": "Décrivez votre projet : le devis arrive sous 24 h ouvrables.",
+      "action": "Demander un devis",
+      "alt": "Un manuscrit terminé, noué d'un ruban rouge, sous une lampe de bureau"
+    }
+  },
+  "prestations": {
+    "ouverture": {
+      "titre": "Cinq prestations, un seul niveau d'exigence",
+      "texte": "Une correction de qualité exige du temps : chaque texte est lu en entier, du premier au dernier mot. Choisissez ce dont votre texte a besoin, et seulement cela.",
+      "action": "Demander un devis",
+      "info": "Dès 0,007 € par mot · frais de dossier 10 € par commande",
+      "alt": "Du manuscrit annoté à la liseuse : les étapes d'une correction, vues de dessus",
+      "p1": "0,007 €",
+      "p1l": "par mot, correction",
+      "p2": "0,013 €",
+      "p2l": "par mot, avec le style",
+      "p3": "45 €",
+      "p3l": "mise en page",
+      "p4": "85 €",
+      "p4l": "mise en page et EPUB"
+    },
+    "corrige": "Ce qui est repris",
+    "livrable": "Ce que vous recevez :",
+    "fichiers": {
+      "titre": "Deux fichiers, et vous gardez la main",
+      "texte": "Chaque correction est visible et réversible : vous acceptez ou refusez chaque modification dans Word.",
+      "f1": "Le suivi des modifications",
+      "f1t": "Corrections en rouge, commentaires ponctuels en jaune pour les points à vérifier avec vous.",
+      "f2": "La version vierge",
+      "f2t": "Le même texte, corrigé, sans aucune annotation : prêt pour l'éditeur, l'impression ou l'autoédition.",
+      "n1": "manuscrit-suivi.docx",
+      "n2": "manuscrit-corrige.docx"
+    },
+    "conditions": {
+      "titre": "Frais, délais et paiement",
+      "frais": "Frais de dossier",
+      "fraisT": "10 € par commande.",
+      "delais": "Délais",
+      "delaisT": "Environ 4 à 6 semaines pour un roman de 60 000 à 80 000 mots, 2 à 3 semaines pour un mémoire. Un traitement prioritaire est possible si vous avez une échéance, avec un éventuel supplément.",
+      "paiement": "Paiement",
+      "paiementT": "Carte bancaire, PayPal ou virement, avant le début de la prestation, par un lien sécurisé après validation du devis.",
+      "alma": "En plusieurs fois",
+      "almaT": "2, 3 ou 4 fois sans frais avec Alma, pour une commande de 50 à 2 000 €, sur demande après réception du devis.",
+      "confidentialite": "Confidentialité",
+      "confidentialiteT": "Seul le correcteur lit votre texte. Il est détruit six mois après la relecture, ou plus tôt sur simple demande."
+    },
+    "faq": {
+      "titre": "Vos questions"
+    },
+    "fin": {
+      "titre": "Un tarif exact, sous 24 h ouvrables",
+      "texte": "Le devis indique le prix, le délai et les prestations incluses. Rien n'est engagé avant votre accord.",
+      "action": "Demander un devis"
+    },
+    "resumeMots": "200 à 400 mots"
+  },
+  "memoires": {
+    "ouverture": {
+      "surtitre": "Mémoires · thèses · TFE · rapports",
+      "titre": "La forme, sans toucher au fond",
+      "texte": "Votre jury lira vos idées, pas vos coquilles. Orthographe, grammaire, typographie et mise en page sont reprises selon les normes de votre établissement.",
+      "action": "Demander un devis",
+      "info": "Environ 2 à 3 semaines pour un mémoire",
+      "alt": "Un mémoire relié à spirale sur une table de bibliothèque"
+    },
+    "travaux": {
+      "titre": "Les travaux corrigés",
+      "texte": "Tout document universitaire ou professionnel rédigé en français."
+    },
+    "perimetre": {
+      "titre": "Ce qui est fait, ce qui ne l'est pas",
+      "fait": "Repris",
+      "pasFait": "Jamais touché",
+      "f1": "Orthographe, grammaire, syntaxe et ponctuation",
+      "f2": "Typographie : espaces, guillemets, majuscules, abréviations",
+      "f3": "Mise en page : page de garde, table des matières, pagination",
+      "f4": "Amélioration stylistique, en option",
+      "n1": "Le fond, les idées et les résultats",
+      "n2": "Les sources ne sont pas vérifiées",
+      "n3": "Votre plan et votre argumentation"
+    },
+    "normes": {
+      "titre": "Les normes de votre établissement",
+      "texte": "Joignez le cahier des charges de votre école ou de votre université : ses règles sont appliquées. À défaut, ce sont les conventions typographiques en vigueur.",
+      "garde1": "Nom de l'établissement",
+      "garde2": "Titre du mémoire",
+      "garde3": "Sous-titre",
+      "garde4": "Prénom Nom",
+      "garde5": "Sous la direction de",
+      "garde6": "Année universitaire",
+      "legende": "Une page de garde se compose, élément par élément, selon le modèle de l'établissement."
+    },
+    "delais": {
+      "titre": "Une date de dépôt ? Dites-la dès la demande",
+      "texte": "Le devis arrive sous 24 h ouvrables. Comptez environ 2 à 3 semaines pour un mémoire ; une correction urgente est possible, et sa faisabilité est confirmée avec le tarif.",
+      "note": "4,9/5",
+      "noteLegende": "note moyenne",
+      "auteurs": "plus de 1 000",
+      "auteursLegende": "étudiants et auteurs accompagnés"
+    },
+    "fin": {
+      "titre": "Votre mémoire, relu avant le jury",
+      "action": "Demander un devis pour un mémoire"
+    }
+  },
+  "test": {
+    "ouverture": {
+      "titre": "Testez votre niveau",
+      "texte": "Huit questions tirées des fautes les plus fréquentes des manuscrits, avec une explication après chaque réponse. Le test complet en compte 25.",
+      "action": "Commencer le test",
+      "info": "Une explication après chaque réponse"
+    },
+    "quiz": {
+      "question": "Question",
+      "sur": "sur",
+      "suivante": "Question suivante",
+      "resultat": "Voir mon résultat",
+      "recommencer": "Recommencer",
+      "score": "Votre score",
+      "bonne": "Bonne réponse",
+      "mauvaise": "Pas tout à fait",
+      "devis": "Faire relire mon texte",
+      "demo": "Échantillon de démonstration écrit pour la maquette : le test du site en compte 25.",
+      "bilan0": "Les pièges courants vous attendent au tournant : une relecture professionnelle vous rendra service.",
+      "bilan1": "Des bases solides, et quelques pièges classiques qui passent encore.",
+      "bilan2": "Très bon niveau : il ne reste que les subtilités.",
+      "bilan3": "Un œil de correcteur. Sur 80 000 mots, il en faudra pourtant deux."
+    },
+    "familles": {
+      "titre": "Cinq familles de pièges",
+      "texte": "Le test complet passe en revue les erreurs que l'on retrouve le plus souvent dans les manuscrits."
+    },
+    "fin": {
+      "titre": "Un doute sur tout un manuscrit ?",
+      "texte": "Un test se fait en cinq minutes. Un roman de 80 000 mots demande un correcteur.",
+      "action": "Demander un devis"
+    }
+  },
+  "devis": {
+    "ouverture": {
+      "titre": "Demander un devis",
+      "texte": "Décrivez votre texte en quatre étapes. Vous n'avez pas besoin de l'envoyer à ce stade : un extrait suffira plus tard.",
+      "action": "Remplir le formulaire",
+      "info": "Gratuit, sans engagement, sous 24 h ouvrables"
+    },
+    "form": {
+      "etape": "Étape",
+      "sur": "sur",
+      "e1": "Votre texte",
+      "e2": "Volume et prestation",
+      "e3": "Échéance et extrait",
+      "e4": "Vos coordonnées",
+      "type": "Type de document",
+      "typeRoman": "Roman, récit, nouvelles",
+      "typeMemoire": "Mémoire, thèse, rapport",
+      "typeAutre": "Autre : CV, lettre, site, document technique",
+      "intitule": "Intitulé du document (facultatif)",
+      "mots": "Nombre de mots approximatif",
+      "motsAide": "Dans Word : Révision, puis Statistiques.",
+      "prestation": "Prestations souhaitées",
+      "pCorrection": "Correction approfondie",
+      "pStyle": "Amélioration stylistique",
+      "pMise": "Mise en page",
+      "pEpub": "Mise en page et EPUB",
+      "pResume": "Résumé narratif",
+      "pCompte": "Compte rendu éditorial",
+      "echeance": "Échéance souhaitée (facultatif)",
+      "extrait": "Un extrait ou le document (facultatif à ce stade)",
+      "extraitAide": "Fichier .doc ou .docx. Il peut aussi être envoyé après le devis.",
+      "nom": "Nom",
+      "email": "Adresse e-mail",
+      "message": "Un mot sur votre projet (facultatif)",
+      "precedent": "Retour",
+      "suivant": "Continuer",
+      "envoyer": "Envoyer ma demande",
+      "donnees": "Vos informations servent uniquement à établir le devis. Politique de confidentialité : à compléter.",
+      "envoye": "Demande simulée : rien n'a été envoyé. Sur le site final, le devis arrivera sous 24 h ouvrables.",
+      "recap": "Votre demande",
+      "recapPrix": "Prix de départ indicatif",
+      "recapNote": "Calculé au tarif de départ, frais de dossier compris. Le devis exact tient compte de la grille dégressive et d'un extrait.",
+      "recapVide": "Indiquez le nombre de mots",
+      "recapForfait": "+ forfaits",
+      "recapAlma": "ou 3 fois",
+      "recapDelai": "Délai indicatif",
+      "des": "dès",
+      "forfaits": "forfaits",
+      "frais": "frais de dossier",
+      "delaiRoman": "Délai indicatif : environ 4 à 6 semaines pour un roman de 60 000 à 80 000 mots.",
+      "delaiMemoire": "Délai indicatif : environ 2 à 3 semaines pour un mémoire."
+    },
+    "contact": {
+      "titre": "Écrire directement",
+      "texte": "Les premiers échanges se font par écrit ; un appel peut être convenu ensuite, à un moment fixé ensemble. Chaque message reçoit une réponse personnelle, sans relance commerciale.",
+      "email": "Adresse",
+      "reponse": "Réponse",
+      "reponseT": "sous 24 h ouvrées",
+      "zone": "Pour qui",
+      "zoneT": "Auteurs et étudiants de France, de Belgique, de Suisse, du Québec et du Canada",
+      "alt": "Une enveloppe ouverte, quelques pages qui en dépassent"
+    },
+    "ensuite": {
+      "titre": "Et ensuite ?",
+      "e1": "Le devis arrive par e-mail, après lecture d'un extrait : tarif exact, délai, prestations incluses.",
+      "e2": "Vous validez, vous réglez, et vous envoyez le document complet.",
+      "e3": "Le texte est corrigé en entier, puis vous recevez vos deux fichiers."
+    }
+  },
+  "introuvable": {
+    "titre": "Coquille !",
+    "texte": "Cette page a sauté à la relecture : elle n'existe pas, ou plus.",
+    "retour": "Revenir à l'accueil",
+    "alt": "Une page blanche, un crayon rouge et quelques miettes de gomme"
+  }
+}

@@ -1,0 +1,1363 @@
+{
+  "site": "https://www.lacorrection.fr/",
+  "date": "2026-12-11T12:39:37.920Z",
+  "pages": [
+    "https://www.lacorrection.fr/",
+    "https://www.lacorrection.fr/foire-aux-questions",
+    "https://www.lacorrection.fr/contenu-editorial-la-correction",
+    "https://www.lacorrection.fr/contenu-editorial-la-correction/categories/redaction",
+    "https://www.lacorrection.fr/contenu-editorial-la-correction/categories/edition",
+    "https://www.lacorrection.fr/test-orthographe",
+    "https://www.lacorrection.fr/devis-correction-manuscrit",
+    "https://www.lacorrection.fr/services-editoriaux",
+    "https://www.lacorrection.fr/mise-en-page",
+    "https://www.lacorrection.fr/amelioration-stylistique-reecriture",
+    "https://www.lacorrection.fr/relecture-correction",
+    "https://www.lacorrection.fr/prestations-correction-relecture",
+    "https://www.lacorrection.fr/correction-manuscrit",
+    "https://www.lacorrection.fr/relecture-memoire-these",
+    "https://www.lacorrection.fr/contact-relecture-correction",
+    "https://www.lacorrection.fr/mentions-legales",
+    "https://www.lacorrection.fr/conditions-generales",
+    "https://www.lacorrection.fr/politique-protection-donnees",
+    "https://www.lacorrection.fr/post/annuaire-maisons-edition",
+    "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/%C3%A9dition",
+    "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/annuaire",
+    "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/%C3%A9diteur",
+    "https://www.lacorrection.fr/post/tarif-correction-manuscrit",
+    "https://www.lacorrection.fr/post/autoedition-erreurs-eviter-publier-livre",
+    "https://www.lacorrection.fr/post/conventions-dialogue-francais-guide-typographique",
+    "https://www.lacorrection.fr/post/correction-manuscrit-professionnelle",
+    "https://www.lacorrection.fr/post/tics-ia-redactionnelle-humaniser-texte",
+    "https://www.lacorrection.fr/post/envoyer-son-manuscrit-aux-maisons-d-edition-en-2024",
+    "https://www.lacorrection.fr/post/se-faire-remarquer-par-un-editeur",
+    "https://www.lacorrection.fr/post/ecrire-un-roman-le-guide",
+    "https://www.lacorrection.fr/post/eut-ou-eut-difference",
+    "https://www.lacorrection.fr/post/il-eut-fallu-ou-il-aurait-fallu",
+    "https://www.lacorrection.fr/post/comment-proteger-son-manuscrit",
+    "https://www.lacorrection.fr/post/alterner-present-et-passe-dans-un-recit",
+    "https://www.lacorrection.fr/post/leur-ou-leurs",
+    "https://www.lacorrection.fr/post/accord-des-plus",
+    "https://www.lacorrection.fr/post/accord-participe-passe-pronom-en",
+    "https://www.lacorrection.fr/post/regles-de-typographie-et-d-orthotypographie",
+    "https://www.lacorrection.fr/post/les-6-etapes-pour-publier-son-livre-sur-amazon",
+    "https://www.lacorrection.fr/post/orthotypographie",
+    "https://www.lacorrection.fr/post/l-importance-de-faire-relire-son-texte-par-un-correcteur-professionnel",
+    "https://www.lacorrection.fr/post/fini-les-fautes-ou-finies-les-fautes",
+    "https://www.lacorrection.fr/post/presenter-son-manuscrit",
+    "https://www.lacorrection.fr/post/point-sur-la-feminisation-des-noms-de-metiers",
+    "https://www.lacorrection.fr/post/erreurs-soumission-manuscrit-editeur",
+    "https://www.lacorrection.fr/post/lettre-accompagnement-editeur",
+    "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/lettre",
+    "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/courrier",
+    "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/maison-d-%C3%A9dition",
+    "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/lettre-d-accompagnement",
+    "https://www.lacorrection.fr/post/impact-erreurs-stylistiques-memoire-these",
+    "https://www.lacorrection.fr/post/confiture-de-fraises-ou-fraise",
+    "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/confiture",
+    "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/fraises",
+    "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/fraise",
+    "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/orthographe",
+    "https://www.lacorrection.fr/post/erreurs-a-eviter-memoire-these",
+    "https://www.lacorrection.fr/post/5-figures-de-style-a-connaitre",
+    "https://www.lacorrection.fr/post/pourquoi-l-ecriture-inclusive-fait-debat",
+    "https://www.lacorrection.fr/post/hypercorrection-3-erreurs-a-eviter"
+  ],
+  "images": [
+    {
+      "fichier": "logo-sombre.png",
+      "nom": "logo-sombre",
+      "origine": "https://static.wixstatic.com/media/0e6922_48b72f3816f047f9b71e67d2482e5903~mv2.png",
+      "page": "https://www.lacorrection.fr/",
+      "pages": 60,
+      "emplacement": "img (entete)",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Correction de manuscrit par un correcteur professionnel",
+        "fichier_origine": ""
+      },
+      "largeur": 1083,
+      "hauteur": 375,
+      "poids": 79761,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "logo",
+      "marque": "principale"
+    },
+    {
+      "fichier": "correction-manuscrit-correcteur.jpg",
+      "nom": "correction-manuscrit-correcteur",
+      "origine": "https://static.wixstatic.com/media/0e6922_d9dd7821621d4ebaaa76d11d03d1472f~mv2.jpg",
+      "page": "https://www.lacorrection.fr/",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Correction de manuscrit par un correcteur professionnel",
+        "fichier_origine": ""
+      },
+      "largeur": 1986,
+      "hauteur": 1733,
+      "poids": 58491,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "credits.png",
+      "nom": "credits",
+      "origine": "https://static.wixstatic.com/media/0e6922_0eb35a5eb80045fca4d2d8f14438ed23%7Emv2.png",
+      "page": "https://www.lacorrection.fr/mentions-legales",
+      "pages": 27,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Crédits",
+        "page": "Mentions légales",
+        "fichier_origine": ""
+      },
+      "largeur": 1890,
+      "hauteur": 1417,
+      "poids": 50569,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "erreurs-frequentes-auteurs.jpg",
+      "nom": "erreurs-frequentes-auteurs",
+      "origine": "https://static.wixstatic.com/media/0e6922_a50684467318468093190b8dfc571878~mv2.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 5,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "erreurs fréquentes des auteurs",
+        "legende": "",
+        "titre": "",
+        "section": "Conventions du dialogue en français : guide typographique complet",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 9504,
+      "hauteur_origine": 6336,
+      "poids": 126825,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "ecrire-premier-roman-2026.jpg",
+      "nom": "ecrire-premier-roman-2026",
+      "origine": "https://static.wixstatic.com/media/0e6922_f96ef1b28db34c0fb66a03d4e9e93fa8~mv2.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Écrire son premier roman en 2026, le guide",
+        "legende": "",
+        "titre": "",
+        "section": "Comment se faire remarquer par un éditeur en 2026 ?",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 1504,
+      "hauteur": 2000,
+      "largeur_origine": 4438,
+      "hauteur_origine": 5900,
+      "poids": 187926,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "confiture-fraise-confiture-fraises.jpg",
+      "nom": "confiture-fraise-confiture-fraises",
+      "origine": "https://static.wixstatic.com/media/nsplsh_426e344649733235306459~mv2_d_3899_5848_s_4_2.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 7,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Confiture de fraise ou confiture de fraises : quelle est la forme correcte?",
+        "legende": "",
+        "titre": "",
+        "section": "Comment une correction professionnelle transforme votre mémoire ou thèse : éliminez erreurs stylistiques et répétitions",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 1333,
+      "hauteur": 2000,
+      "largeur_origine": 3899,
+      "hauteur_origine": 5848,
+      "poids": 449340,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "5-figures-style-connaitre.jpg",
+      "nom": "5-figures-style-connaitre",
+      "origine": "https://static.wixstatic.com/media/0e6922_0e603ad937074e63bff32be64a99fda5~mv2.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "5 figures de style à connaître pour enrichir vos écrits",
+        "legende": "",
+        "titre": "",
+        "section": "Les 7 erreurs les plus courantes à éviter dans votre mémoire ou thèse",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 5766,
+      "hauteur_origine": 3844,
+      "poids": 160466,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "comment-correction-professionnelle.jpg",
+      "nom": "comment-correction-professionnelle",
+      "origine": "https://static.wixstatic.com/media/5efd91ceb2334b4aa63e177d144f4168.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Comment une correction professionnelle transforme votre mémoire ou thèse : éliminez erreurs stylistiques et répétitions",
+        "legende": "",
+        "titre": "",
+        "section": "Comment écrire une lettre d’accompagnement percutante pour séduire un éditeur ?",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 5616,
+      "hauteur_origine": 3744,
+      "poids": 172407,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "regles-typographie.jpg",
+      "nom": "regles-typographie",
+      "origine": "https://static.wixstatic.com/media/0e6922_0096360091e342b58f643558b1eb9521~mv2.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "règles typographie",
+        "legende": "",
+        "titre": "",
+        "section": "L’accord du participe passé avec “en” : une règle essentielle pour éviter les erreurs courantes",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 5184,
+      "hauteur_origine": 3888,
+      "poids": 324498,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "pourquoi-faire-appel-relecteur.jpg",
+      "nom": "pourquoi-faire-appel-relecteur",
+      "origine": "https://static.wixstatic.com/media/0e6922_e79ee09b4d384da7a611780b6af041a4~mv2.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Pourquoi faire appel à un relecteur professionnel pour corriger votre texte ?",
+        "legende": "",
+        "titre": "",
+        "section": "Qu’est-ce que l’orthotypographie ?",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 5184,
+      "hauteur_origine": 3456,
+      "poids": 248911,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "7-erreurs-plus-courantes.webp",
+      "nom": "7-erreurs-plus-courantes",
+      "origine": "https://static.wixstatic.com/media/0e6922_ea2b84b7f31d4f64b7343989b735ae3c~mv2.webp",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Les 7 erreurs les plus courantes à éviter dans votre mémoire ou thèse",
+        "legende": "",
+        "titre": "",
+        "section": "Confiture de fraise ou confiture de fraises : quelle est la forme correcte?",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 1333,
+      "hauteur": 2000,
+      "largeur_origine": 3456,
+      "hauteur_origine": 5184,
+      "poids": 301726,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "proteger-manuscrit.jpg",
+      "nom": "proteger-manuscrit",
+      "origine": "https://static.wixstatic.com/media/0e6922_5c13cee5b7374759904a28803709aacc~mv2_d_5906_2953_s_4_2.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "protéger manuscrit",
+        "legende": "",
+        "titre": "",
+        "section": "Subjonctif plus-que-parfait : faut-il dire “il eût fallu” ou “il aurait fallu” ?",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1000,
+      "largeur_origine": 5906,
+      "hauteur_origine": 2953,
+      "poids": 207341,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "qu-est-hypercorrection-3.jpg",
+      "nom": "qu-est-hypercorrection-3",
+      "origine": "https://static.wixstatic.com/media/0e6922_1afee4b1ab834198b2338374b75fd5fe~mv2.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Qu’est-ce que l’hypercorrection ? 3 erreurs à éviter",
+        "legende": "",
+        "titre": "",
+        "section": "Pourquoi l’écriture inclusive fait-elle autant débat ?",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1502,
+      "largeur_origine": 4592,
+      "hauteur_origine": 3448,
+      "poids": 223726,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "feminisation-noms-metiers.png",
+      "nom": "feminisation-noms-metiers",
+      "origine": "https://static.wixstatic.com/media/0e6922_c2060c166c684d38a389e2f646c61c18~mv2.png",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "féminisation noms de métiers",
+        "legende": "",
+        "titre": "",
+        "section": "Comment préparer et présenter votre manuscrit pour une maison d’édition : guide complet",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1250,
+      "largeur_origine": 5000,
+      "hauteur_origine": 3125,
+      "poids": 541279,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "lettre-accompagnement-manuscrit.jpg",
+      "nom": "lettre-accompagnement-manuscrit",
+      "origine": "https://static.wixstatic.com/media/0e6922_4108e516b44d43c8b4f38fa1490ec476~mv2.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 8,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "lettre accompagnement manuscrit",
+        "legende": "",
+        "titre": "",
+        "section": "Les 7 erreurs courantes à éviter lors de la soumission de votre manuscrit à un éditeur",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 4297,
+      "hauteur_origine": 2864,
+      "poids": 313631,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "presenter-manuscrit-editeur.jpg",
+      "nom": "presenter-manuscrit-editeur",
+      "origine": "https://static.wixstatic.com/media/f0af4840c5704569b1bd7daeeb2589a9.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "présenter manuscrit éditeur",
+        "legende": "",
+        "titre": "",
+        "section": "\"Fini les fautes !\" ou \"Finies les fautes !\"",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1328,
+      "largeur_origine": 4288,
+      "hauteur_origine": 2848,
+      "poids": 203793,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "soumettre-manuscrit-editeur.jpg",
+      "nom": "soumettre-manuscrit-editeur",
+      "origine": "https://static.wixstatic.com/media/11062b_56272ab737c2439aa0ea1fb4a4ed724a~mv2.jpeg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "soumettre manuscrit éditeur",
+        "legende": "",
+        "titre": "",
+        "section": "La féminisation des noms de métiers : enjeux, règles et bonnes pratiques",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 4275,
+      "hauteur_origine": 2850,
+      "poids": 232672,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "auteur-autoedite-preparant-publication.jpg",
+      "nom": "auteur-autoedite-preparant-publication",
+      "origine": "https://static.wixstatic.com/media/0e6922_514708c02d8b4e81b9dda4d76df06252~mv2.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 21,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Auteur autoédité préparant la publication de son livre – éviter les erreurs avant l'autoédition.",
+        "legende": "",
+        "titre": "",
+        "section": "Quel tarif pour faire corriger un manuscrit ? Comprendre le prix d'un devis",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 4000,
+      "hauteur_origine": 3000,
+      "poids": 356889,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "annuaire-maisons-edition-2026.jpg",
+      "nom": "annuaire-maisons-edition-2026",
+      "origine": "https://static.wixstatic.com/media/nsplsh_e76fb44706d34537b929eae9367b1d69~mv2.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 24,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "L’annuaire des maisons d’édition 2026 (150 fiches)",
+        "legende": "",
+        "titre": "",
+        "section": "Correction, orthographe, style : conseils pratiques pour auteurs et rédacteurs.",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 1500,
+      "hauteur": 2000,
+      "largeur_origine": 2925,
+      "hauteur_origine": 3900,
+      "poids": 659893,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "comment-envoyer-manuscrit-maisons.jpg",
+      "nom": "comment-envoyer-manuscrit-maisons",
+      "origine": "https://static.wixstatic.com/media/0e6922_2fd28a891530439aa3f778a365d26bb2~mv2.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Où et comment envoyer son manuscrit aux maisons d'édition en 2026 ?",
+        "legende": "",
+        "titre": "",
+        "section": "Les tics de l'IA rédactionnelle : comment les repérer et humaniser un texte",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 1899,
+      "hauteur": 2000,
+      "largeur_origine": 2923,
+      "hauteur_origine": 3078,
+      "poids": 523807,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "orthotypographie.jpg",
+      "nom": "orthotypographie",
+      "origine": "https://static.wixstatic.com/media/0e6922_2eec3c8a7ea8499eac75fa8bcfd19ccf~mv2_d_3126_2076_s_2.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "orthotypographie",
+        "legende": "",
+        "titre": "",
+        "section": "Les 6 étapes essentielles pour publier votre livre sur Amazon avec Kindle Direct Publishing",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1328,
+      "largeur_origine": 3126,
+      "hauteur_origine": 2076,
+      "poids": 301662,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "comment-se-faire-remarquer.png",
+      "nom": "comment-se-faire-remarquer",
+      "origine": "https://static.wixstatic.com/media/0e6922_9a55eddcdc4e46a6a47d049c7ba6d94f~mv2.png",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Comment se faire remarquer par un éditeur en 2026 ?",
+        "legende": "",
+        "titre": "",
+        "section": "Où et comment envoyer son manuscrit aux maisons d'édition en 2026 ?",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 3000,
+      "hauteur_origine": 2000,
+      "poids": 452963,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "pourquoi-ecriture-inclusive-fait.jpg",
+      "nom": "pourquoi-ecriture-inclusive-fait",
+      "origine": "https://static.wixstatic.com/media/0e6922_c6602b2dcc6c492c8b52c92d0246bca1~mv2.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Pourquoi l’écriture inclusive fait-elle autant débat ?",
+        "legende": "",
+        "titre": "",
+        "section": "5 figures de style à connaître pour enrichir vos écrits",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 1600,
+      "hauteur": 2000,
+      "largeur_origine": 2090,
+      "hauteur_origine": 2613,
+      "poids": 101879,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "supprimer-tics-ia-redactionnelle.jpg",
+      "nom": "supprimer-tics-ia-redactionnelle",
+      "origine": "https://static.wixstatic.com/media/0e6922_34e6f396039c4e5ca75c45c7a5840a49~mv2.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Supprimer les tics de l'IA rédactionnelle",
+        "legende": "",
+        "titre": "",
+        "section": "Sept erreurs fréquentes que même les bons auteurs laissent passer",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1787,
+      "largeur_origine": 2160,
+      "hauteur_origine": 1930,
+      "poids": 296908,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "combien-coute-correction-illustration.png",
+      "nom": "combien-coute-correction-illustration",
+      "origine": "https://static.wixstatic.com/media/0e6922_ee3a511ce3e44cfba1a84dbc3b07aa01~mv2.png",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 34,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Combien coûte une correction — illustration d'un auteur relisant son manuscrit",
+        "legende": "",
+        "titre": "",
+        "section": "L’annuaire des maisons d’édition 2026 (150 fiches)",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 1024,
+      "hauteur": 1024,
+      "poids": 2019687,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "fini-fautes-finies-fautes.jpg",
+      "nom": "fini-fautes-finies-fautes",
+      "origine": "https://static.wixstatic.com/media/0e6922_a4d093f450cc4c34b03b7fcc3453144f~mv2.jpg",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "\"Fini les fautes !\" ou \"Finies les fautes !\"",
+        "legende": "",
+        "titre": "",
+        "section": "Pourquoi faire appel à un relecteur professionnel pour corriger votre texte ?",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 1000,
+      "hauteur": 705,
+      "poids": 122768,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "6-etapes-essentielles-publier.png",
+      "nom": "6-etapes-essentielles-publier",
+      "origine": "https://static.wixstatic.com/media/0e6922_d93da0720e0e41bcbce9836ffaac6caf~mv2.png",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Les 6 étapes essentielles pour publier votre livre sur Amazon avec Kindle Direct Publishing",
+        "legende": "",
+        "titre": "",
+        "section": "Les règles de typographie à connaître absolument pour un texte réussi",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 800,
+      "hauteur": 480,
+      "poids": 20773,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "conventions-dialogue-francais-guide.png",
+      "nom": "conventions-dialogue-francais-guide",
+      "origine": "https://static.wixstatic.com/media/0e6922_3aa291382783463da08cd75075cee893~mv2.png",
+      "page": "https://www.lacorrection.fr/contenu-editorial-la-correction",
+      "pages": 15,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Conventions du dialogue en français : guide typographique complet",
+        "legende": "",
+        "titre": "",
+        "section": "Autoédition : 10 erreurs à ne pas commettre avant de publier son livre",
+        "page": "Articles et conseils",
+        "fichier_origine": ""
+      },
+      "largeur": 608,
+      "hauteur": 402,
+      "poids": 115039,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "offrez-texte-correction-qu.png",
+      "nom": "offrez-texte-correction-qu",
+      "origine": "https://static.wixstatic.com/media/0e6922_e981ccb976ea492a922cb08af5fa852c~mv2.png",
+      "page": "https://www.lacorrection.fr/devis-correction-manuscrit",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Offrez à votre texte la correction qu’il mérite vraiment.",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 750,
+      "largeur_origine": 2400,
+      "hauteur_origine": 900,
+      "poids": 14237,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "comment-se-deroule-correction.png",
+      "nom": "comment-se-deroule-correction",
+      "origine": "https://static.wixstatic.com/media/0e6922_ab516a79a76b43f3aa13dcc13b796e2d~mv2.png",
+      "page": "https://www.lacorrection.fr/relecture-memoire-these",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Comment se déroule la correction, concrètement ?",
+        "page": "Offrez à votre mémoire la correction qu'il mérite.",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 750,
+      "largeur_origine": 4800,
+      "hauteur_origine": 1800,
+      "poids": 12640,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "offrez-memoire-correction-qu.png",
+      "nom": "offrez-memoire-correction-qu",
+      "origine": "https://static.wixstatic.com/media/0e6922_b335cc65e78b4ee7a49eadd73b333e21~mv2.png",
+      "page": "https://www.lacorrection.fr/relecture-memoire-these",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Offrez à votre mémoire la correction qu'il mérite.",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 750,
+      "largeur_origine": 4800,
+      "hauteur_origine": 1800,
+      "poids": 19133,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "se-faire-editer-publier.jpg",
+      "nom": "se-faire-editer-publier",
+      "origine": "https://static.wixstatic.com/media/0e6922_7d6c8af4d09348f8bab1462984600b51~mv2_d_6000_4000_s_4_2.jpg",
+      "page": "https://www.lacorrection.fr/post/se-faire-remarquer-par-un-editeur",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "se faire éditer publier, conseils être repéré par une maison d'édition, un éditeur. Relecture correction de manuscrit, présentation soignée,",
+        "legende": "",
+        "titre": "",
+        "section": "Comment se faire remarquer par un éditeur en 2026 ?",
+        "page": "Comment se faire remarquer par un éditeur en 2026 ?",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1333,
+      "largeur_origine": 6000,
+      "hauteur_origine": 4000,
+      "poids": 233147,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "quelques-abreviations.png",
+      "nom": "quelques-abreviations",
+      "origine": "https://static.wixstatic.com/media/0e6922_f0773644990a43ab9da87bd06ce5c443~mv2.png",
+      "page": "https://www.lacorrection.fr/post/regles-de-typographie-et-d-orthotypographie",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Quelques abréviations",
+        "page": "Les règles de typographie à connaître absolument pour un texte réussi",
+        "fichier_origine": ""
+      },
+      "largeur": 1234,
+      "hauteur": 356,
+      "poids": 153826,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "creation-ebook-kindle-livre.png",
+      "nom": "creation-ebook-kindle-livre",
+      "origine": "https://static.wixstatic.com/media/0e6922_9649f6597443435ca6b3406bbd96ae82~mv2.png",
+      "page": "https://www.lacorrection.fr/post/les-6-etapes-pour-publier-son-livre-sur-amazon",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Création de votre ebook Kindle ou de votre livre broché",
+        "page": "Les 6 étapes essentielles pour publier votre livre sur Amazon avec Kindle Direct Publishing",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 849,
+      "largeur_origine": 2228,
+      "hauteur_origine": 946,
+      "poids": 963895,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    }
+  ],
+  "ecartees": [
+    {
+      "url": "https://www.lacorrection.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/contenu-editorial-la-correction/categories/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/contenu-editorial-la-correction/categories/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/contenu-editorial-la-correction/tags/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.lacorrection.fr/post/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/0e6922_91b0e9f0f82d4d59ab7e73cd7e8a606f~mv2.png",
+      "raison": "repetee sur 53/60 pages"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/0e6922_66c99b76a24c4b3d8122228f8b14c714~mv2.png",
+      "raison": "repetee sur 52/60 pages"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=2000487286.1796992406&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=4&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616986%7E115938466%7E115938468%7E120213116%7E120385422%7E124411064%7E124706729%7E124706737&z=63003150",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=49907778.1796992416&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=9&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616985%7E115938466%7E115938469%7E120213116%7E120385423%7E124706729%7E124706737&z=1797949993",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1218706114.1796992424&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=17&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938468%7E120213116%7E120385423%7E124706729%7E124706737&z=24414089",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1589559451.1796992431&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=7&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938468%7E119404697%7E120213116%7E120385422%7E124706729%7E124706737&z=1657325341",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1082456549.1796992411&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=15&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616986%7E115938466%7E115938468%7E120213116%7E120385422%7E124706729%7E124706737%7E124970092&z=925100923",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=121592656.1796992438&gtm=45je6c91h1v9166147799za20ozb830622606zd830622606xf1&rcb=10&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938469%7E120213116%7E120385422%7E124706729%7E124706737&z=1653981275",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=652105325.1796992442&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=14&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616986%7E115938466%7E115938468%7E120213116%7E120385423%7E124706729%7E124706737&z=1605791447",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=11155718.1796992446&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=13&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938468%7E118012009%7E119404696%7E120213116%7E120385422%7E124706729%7E124706737&z=1416459819",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=395228128.1796992450&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=3&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938469%7E120213116%7E120385423%7E124706729%7E124706737&z=1261430635",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1390108937.1796992457&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=16&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938468%7E120213116%7E120385423%7E124706729%7E124706737%7E124896444&z=1176704984",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=66773848.1796992462&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=16&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938468%7E120213116%7E120385423%7E124706729%7E124706737%7E124896446&z=1959076203",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=303847468.1796992467&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=11&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938468%7E119404696%7E120213116%7E120385422%7E124706729%7E124706737%7E124896444&z=166265855",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=356129207.1796992477&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=14&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938469%7E120213116%7E120385422%7E124706729%7E124706737&z=111269359",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=751285603.1796992472&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=18&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938468%7E120213116%7E120385423%7E124325909%7E124706729%7E124706737%7E124896446&z=1225910143",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=2126399841.1796992487&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=16&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938468%7E120213116%7E120385422%7E124706729%7E124706737&z=1305691419",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1771522182.1796992483&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=8&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616986%7E115938465%7E115938469%7E120213116%7E120385422%7E124706729%7E124706737%7E124896446&z=1567395152",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=415650544.1796992490&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=1&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938468%7E120213116%7E120385422%7E124706729%7E124706737%7E124896445&z=117226114",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1222789812.1796992496&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=3&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938469%7E120213116%7E120385423%7E124706729%7E124706737&z=1851234903",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=629596208.1796992500&gtm=45je6ca0h2v9166147799za20ozb830622606zd830622606xf1&rcb=9&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616985%7E115938465%7E115938468%7E120213116%7E120385422%7E124706729%7E124706737&z=666253481",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=860392718.1796992514&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=19&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938468%7E120213116%7E120385422%7E124706729%7E124706737&z=1911005068",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1786508487.1796992522&gtm=45je6c91h1v9166147799za20ozb830622606zd830622606xf1&rcb=14&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938469%7E120213116%7E120385423%7E124706729%7E124706737&z=742843342",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=211143123.1796992529&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=0&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616986%7E115938465%7E115938469%7E120213116%7E120385422%7E124706729%7E124706737&z=399354787",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1126164569.1796992536&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=16&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616986%7E115938466%7E115938469%7E120213116%7E120385422%7E124706729%7E124706737&z=2067220238",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=2034841916.1796992542&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=1&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938468%7E119404697%7E120213116%7E120385422%7E124706729%7E124706737&z=446560817",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=720774137.1796992547&gtm=45je6ca0h2v9166147799za20ozb830622606zd830622606xf1&rcb=11&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616985%7E115938465%7E115938468%7E120213116%7E120385422%7E121284208%7E124706729%7E124706737&z=546649249",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=2126924929.1796992554&gtm=45je6ca0h2v9166147799za20ozb830622606zd830622606xf1&rcb=6&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616986%7E115938465%7E115938468%7E120213116%7E120385423%7E124706729%7E124706737&z=496449628",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=146494191.1796992565&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=2&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938469%7E120213116%7E120385422%7E124706729%7E124706737&z=1439324161",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=434894929.1796992559&gtm=45je6ca0h2v9166147799za20ozb830622606zd830622606xf1&rcb=3&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616985%7E115938466%7E115938469%7E120213116%7E120385422%7E124706729%7E124706737&z=1037975380",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=2351539.1796992579&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=5&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938469%7E120213116%7E120385423%7E121284208%7E124706729%7E124706737&z=617296037",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=670739685.1796992585&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=14&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616986%7E115938465%7E115938468%7E120213116%7E120385423%7E124706729%7E124706737&z=1890128899",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1418965157.1796992590&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=12&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938469%7E119404697%7E120213116%7E120385422%7E124706729%7E124706737&z=1667577199",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=340115192.1796992602&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=9&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616985%7E115938466%7E115938468%7E119404696%7E120213116%7E120385423%7E124706729%7E124706737&z=2054013709",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1564826251.1796992597&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=2&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616986%7E115938466%7E115938469%7E118012008%7E119404696%7E120213116%7E120385423%7E124706729%7E124706737%7E124896444&z=1504397151",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=2048336267.1796992608&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=13&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616985%7E115938465%7E115938469%7E120213116%7E120385422%7E124706729%7E124706737&z=347757910",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1005162623.1796992613&gtm=45je6ca0h2v9166147799za20ozb830622606zd830622606xf1&rcb=14&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938468%7E119863601%7E120213116%7E120385422%7E124706729%7E124706737&z=1634947737",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1886283863.1796992618&gtm=45je6c91h1v9166147799za20ozb830622606zd830622606xf1&rcb=4&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938468%7E119404696%7E120213116%7E120385423%7E124706729%7E124706737&z=1252361667",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=114867612.1796992623&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=5&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616986%7E115938466%7E115938468%7E120213116%7E120385422%7E124706729%7E124706737%7E124896444&z=1074742453",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=2071123318.1796992629&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=12&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616985%7E115938466%7E115938468%7E120213116%7E120385423%7E124411063%7E124706729%7E124706737%7E124896444&z=2120947405",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1043869008.1796992635&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=5&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616985%7E115938466%7E115938468%7E120213116%7E120385422%7E124706729%7E124706737%7E124896444&z=2100381140",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=773538261.1796992640&gtm=45je6c91h1v9166147799za20ozb830622606zd830622606xf1&rcb=5&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938469%7E120213116%7E120385422%7E124706729%7E124706737%7E124896445&z=312431092",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=937558948.1796992646&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=12&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616986%7E115938466%7E115938469%7E119404697%7E120213116%7E120385422%7E124706729%7E124706737&z=961312955",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=850173842.1796992651&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=14&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616986%7E115938465%7E115938468%7E119404696%7E120213116%7E120385423%7E124706729%7E124706737&z=1301506018",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1878631373.1796992573&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=5&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616986%7E115938466%7E115938468%7E120213116%7E120385423%7E124706729%7E124706737&z=1868447865",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1788322350.1796992663&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=16&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938468%7E120213116%7E120385422%7E124706729%7E124706737%7E124896444&z=1116056457",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=392944963.1796992668&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=11&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938468%7E120213116%7E120385423%7E124706729%7E124706737%7E124896446&z=806730304",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1803694425.1796992672&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=10&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938469%7E119404697%7E120213116%7E120385423%7E124706729%7E124706737%7E124932869&z=1294627837",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=531648855.1796992680&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=11&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938468%7E120213116%7E120385423%7E124706729%7E124706737&z=1966560889",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=550724332.1796992688&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=5&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938469%7E119404697%7E119793972%7E120213116%7E120385423%7E124706729%7E124706737&z=1252924320",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=636773570.1796992695&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=3&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616985%7E115938465%7E115938468%7E119793973%7E120213116%7E120385423%7E124706729%7E124706737&z=1099591326",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1778611031.1796992703&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=12&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938468%7E120213116%7E120385423%7E124706729%7E124706737&z=1566392046",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=321069088.1796992657&gtm=45je6ca0h2v9166147799za20ozb830622606zd830622606xf1&rcb=14&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938469%7E120213116%7E120385423%7E124706729%7E124706737&z=788119466",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=19950863.1796992715&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=18&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616986%7E115938466%7E115938469%7E120213116%7E120385423%7E124706729%7E124706737&z=2118237279",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1867332331.1796992709&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=19&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938469%7E120213116%7E120385423%7E124325910%7E124706729%7E124706737%7E124896446&z=1750418368",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1888053315.1796992732&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=11&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938468%7E120213116%7E120385422%7E124706729%7E124706737&z=2004715062",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1464486351.1796992740&gtm=45je6c91h1v9166147799za20ozb830622606zd830622606xf1&rcb=9&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938469%7E118012008%7E120213116%7E120385422%7E124325910%7E124706729%7E124706737&z=531990688",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=152760784.1796992724&gtm=45je6c91h1v9166147799za20ozb830622606zd830622606xf1&rcb=0&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616985%7E115938466%7E115938468%7E120213116%7E120385423%7E124706729%7E124706737%7E124896445&z=120727546",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1294667537.1796992747&gtm=45je6ca0h2v9166147799za20ozb830622606zd830622606xf1&rcb=15&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938469%7E120213116%7E120385423%7E124706729%7E124706737%7E124896445&z=292496785",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=1896309100.1796992753&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=15&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938466%7E115938469%7E120213116%7E120385422%7E124706729%7E124706737%7E124896444&z=1621725523",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=345012307.1796992759&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=10&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115938465%7E115938468%7E120213116%7E120385422%7E124706729%7E124706737&z=1060711849",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&tid=G-41193RFW78&cid=109929780.1796992765&gtm=45je6c91v9166147799za20ozb830622606zd830622606xf1&rcb=4&aip=1&dma=1&dma_cps=a&gcs=G1--&gcd=13l3l3R2l5l1&npa=1&frm=0&tag_exp=115616986%7E115938466%7E115938468%7E120213116%7E120385422%7E124706729%7E124706737%7E124896444&z=1016776219",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/0e6922_0eb35a5eb80045fca4d2d8f14438ed23~mv2.png",
+      "raison": "meme image que https://static.wixstatic.com/media/0e6922_0eb35a5eb80045fca4d2d8f14438ed23%7Emv2.png en 1890x1417"
+    }
+  ]
+}

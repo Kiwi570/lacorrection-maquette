@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Correction — trois directions</title>
+<meta name="claude:search" content="Planche de trois directions artistiques pour la maquette du site d'un correcteur professionnel de manuscrits. Chaque direction montre sa palette avec les contrastes mesurés, ses polices, son traitement des titres et le moment de l'accueil en une phrase, avec un petit aperçu dessiné.">
+<style>
+/* VOICE: planche de travail d'un directeur artistique, sobre, chaque direction dans ses vraies couleurs.
+   IDEA: trois bandes pleine largeur, comme trois épreuves posées l'une sous l'autre.
+   PICTURE: un aperçu du moment de chaque direction, dessiné en HTML.
+   COLOUR and TYPE: celles de chaque direction ; l'en-tête en gris neutre.
+   LAYOUT: bandes empilées, texte à gauche, aperçu à droite, une colonne sous 760 px. */
+@font-face{font-family:"Literata";src:url(polices/literata-latin-opsz-normal.woff2) format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:"Literata";src:url(polices/literata-latin-opsz-italic.woff2) format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Public Sans";src:url(polices/public-sans-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"Public Sans";src:url(polices/public-sans-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:"Instrument Serif";src:url(polices/instrument-serif-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Serif";src:url(polices/instrument-serif-latin-400-italic.woff2) format("woff2");font-style:italic}
+@font-face{font-family:"Hanken Grotesk";src:url(polices/hanken-grotesk-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"Hanken Grotesk";src:url(polices/hanken-grotesk-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:"Sofia Sans Condensed";src:url(polices/sofia-sans-condensed-latin-800-normal.woff2) format("woff2");font-weight:800}
+@font-face{font-family:"Host Grotesk";src:url(polices/host-grotesk-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"Host Grotesk";src:url(polices/host-grotesk-latin-600-normal.woff2) format("woff2");font-weight:600}
+*{box-sizing:border-box;min-width:0}
+html{color-scheme:light}
+body{margin:0;font:16px/1.55 system-ui,sans-serif;color:#1c1b19;background:#e9e7e2;overflow-x:clip}
+.tete{padding:28px max(5vw,16px) 22px;background:#e9e7e2}
+.tete h1{margin:0 0 6px;font:600 26px/1.15 system-ui,sans-serif}
+.tete p{margin:0;max-width:72ch;color:#4a4844}
+.polices{margin-top:12px;font-size:14px;color:#4a4844}
+.d{padding:clamp(28px,4vw,56px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:760px){.d{grid-template-columns:minmax(0,1fr)}}
+.num{font-size:13px;letter-spacing:.02em;opacity:.8;margin:0 0 10px}
+.d h2{margin:0 0 14px}
+.d p{margin:0 0 12px;max-width:62ch}
+.sw{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.sw div{width:118px;font-size:12.5px;line-height:1.35}
+.sw i{display:block;height:46px;border-radius:6px;margin-bottom:6px;box-shadow:inset 0 0 0 1px rgba(127,127,127,.35)}
+.meta{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 14px;font-size:14.5px;margin-top:14px}
+.meta b{font-weight:600}
+.moment{margin-top:16px;padding:14px 16px;border-radius:8px;font-size:15px}
+.reco{display:inline-block;font-size:13px;padding:3px 10px;border-radius:99px;margin-left:8px;vertical-align:middle}
+/* Direction 1 */
+.d1{background:#FBFAF7;color:#1c1b19;font-family:"Public Sans",sans-serif}
+.d1 h2{font:500 clamp(40px,5vw,64px)/1.02 "Literata",serif;letter-spacing:-.01em;font-variation-settings:"opsz" 72}
+.d1 h2 em{color:#C8102E}
+.d1 .moment{background:#F1EEE8}
+.d1 .reco{background:#C8102E;color:#fff}
+.page1{background:#fff;border-radius:4px;box-shadow:0 18px 40px -18px rgba(40,30,20,.35),0 0 0 1px #e6e2da;padding:30px 30px 34px;position:relative;font:18px/1.75 "Literata",serif;overflow:hidden}
+.page1 .lignes{position:relative;padding-top:.6em}
+.page1 .net,.page1 .suivi{margin:0}
+.page1 .suivi{position:absolute;inset:0;padding-top:.6em;clip-path:inset(0 38% 0 0);background:#fff}
+.page1 .net,.page1 .suivi{white-space:nowrap;line-height:2.2}
+.page1 del{color:#C8102E;text-decoration-thickness:1.5px;position:relative}
+.page1 del::after{content:attr(data-c);position:absolute;left:0;top:-1.25em;font:italic 600 .72em/1 "Literata",serif;color:#C8102E;text-decoration:none}
+.page1 .page-lignes{font-size:clamp(13px,1.35vw,18px)}
+.page1 mark{background:#F6D84A;padding:0 2px}
+.regle{position:absolute;top:0;bottom:0;left:62%;width:2px;background:#C8102E}
+.regle::after{content:"";position:absolute;top:50%;left:50%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:#C8102E;box-shadow:0 4px 12px rgba(200,16,46,.4)}
+.etiq{display:flex;justify-content:space-between;font:600 12.5px/1 "Public Sans",sans-serif;margin-top:16px;color:#5b5750}
+.etiq span:first-child{color:#C8102E}
+/* Direction 2 */
+.d2{background:#121417;color:#F3EEE3;font-family:"Hanken Grotesk",sans-serif}
+.d2 h2{font:400 clamp(48px,6.4vw,84px)/.95 "Instrument Serif",serif}
+.d2 .moment{background:#1C1F24}
+.d2 .reco{background:#E8542F;color:#121417}
+.etats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;align-items:end}
+.et{background:#F3EEE3;color:#121417;border-radius:3px;padding:8px 7px 10px;font:10.5px/1.45 "Instrument Serif",serif;min-height:150px;position:relative}
+.et b{display:block;font:600 10.5px/1.2 "Hanken Grotesk",sans-serif;margin-bottom:6px}
+.et s{color:#c23b1d}
+.et.liseuse{background:#2a2d33;color:#F3EEE3;border-radius:12px;padding:12px 10px;min-height:170px}
+.et.liseuse span{display:block;background:#F3EEE3;color:#121417;border-radius:4px;padding:8px 6px;height:120px}
+.prix{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:10px;font:600 13px/1.25 "Hanken Grotesk",sans-serif;color:#E8542F}
+.rail{height:2px;background:#3a3e45;margin-top:14px;position:relative}
+.rail i{position:absolute;left:0;top:0;height:2px;width:62%;background:#E8542F}
+/* Direction 3 */
+.d3{background:#1F3FBF;color:#fff;font-family:"Host Grotesk",sans-serif}
+.d3 h2{font:800 clamp(52px,7vw,92px)/.9 "Sofia Sans Condensed",sans-serif;text-transform:uppercase;letter-spacing:-.005em}
+.d3 .moment{background:#18339e}
+.d3 .reco{background:#FFD23F;color:#1F3FBF}
+.outil{background:#fff;color:#16245e;border-radius:10px;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:18px;align-items:end}
+.outil .chiffre{font:800 56px/.9 "Sofia Sans Condensed",sans-serif;color:#1F3FBF}
+.outil small{display:block;font-size:13px;color:#3b4a86;margin-top:6px}
+.curseur{height:6px;border-radius:3px;background:#dfe4f6;margin:18px 0 6px;position:relative}
+.curseur i{position:absolute;left:0;top:0;height:6px;width:55%;border-radius:3px;background:#1F3FBF}
+.curseur b{position:absolute;left:55%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:#FFD23F;box-shadow:0 0 0 3px #1F3FBF}
+.pile{display:flex;flex-direction:column-reverse;gap:0}
+.pile i{display:block;height:7px;background:#fff;border:1px solid #cbd2ec;border-radius:1px;margin-top:-2px}
+.pile i:nth-child(odd){transform:translateX(3px)}
+.outil .surligne{background:#FFD23F;color:#16245e;padding:0 4px}
+.pied{padding:22px max(5vw,16px) 34px;font-size:14px;color:#4a4844}
+</style>
+</head>
+<body>
+<header class="tete">
+  <h1>La Correction — trois directions pour la maquette</h1>
+  <p>Chaque bande est montrée dans ses vraies couleurs et ses vraies polices. Le moment de l'accueil est dit en une phrase, avec les vraies données du site. L'extrait de roman est de démonstration (il ne vient pas du site).</p>
+  <p class="polices"><b>Polices des dix dernières maquettes</b> : Archivo Expanded, Besley, Fraunces (×2), Big Shoulders Display, League Spartan, Young Serif, Gloock (×2), Archivo. Aucune n'est reprise ici, ni leurs couples.</p>
+</header>
+
+<section class="d d1">
+  <div>
+    <p class="num">Direction 1 <span class="reco">Recommandée</span></p>
+    <h2>Le texte reste <em>le vôtre</em>.</h2>
+    <p>Une page blanche de livre, de l'air, et l'encre rouge du correcteur comme seule couleur vive. Une bande nuit pour l'appel final. Titres en Literata (le caractère d'un livre), texte en Public Sans. Titres unis, un mot en italique rouge sur l'ouverture et deux autres titres au plus.</p>
+    <div class="sw">
+      <div><i style="background:#FBFAF7"></i>#FBFAF7 fond papier</div>
+      <div><i style="background:#F1EEE8"></i>#F1EEE8 second fond</div>
+      <div><i style="background:#1B1D26"></i>#1B1D26 bande nuit</div>
+      <div><i style="background:#C8102E"></i>#C8102E rouge correcteur · blanc dessus 5,88:1</div>
+      <div><i style="background:#F6D84A"></i>#F6D84A jaune des commentaires (moment seul)</div>
+    </div>
+    <div class="meta">
+      <b>Plan</b><span>Le moment dans l'ouverture → les cinq prestations et leurs prix → la relecture humaine → méthode en 4 temps → le devis en 4 chiffres → Claire P. et 4,9/5 → mémoires et thèses → articles → appel final.</span>
+      <b>Animations</b><span>Intro : un trait rouge souligne « La Correction », un signe d'insertion ouvre la page. Titres qui s'écrivent ligne à ligne, guillemets « » qui se referment, chiffres du devis qui comptent, coquilles qui se corrigent toutes seules dans les titres. Voile : une page qui se tourne.</span>
+      <b>Proche de</b><span>Cirenza (éditorial clair, un moment à la main)</span>
+    </div>
+    <div class="moment"><b>Le moment · « Sous la page propre » · ce qu'il y a dessous · à la main, sur place, dans l'ouverture</b><br>Le visiteur fait glisser une réglette rouge sur une page de roman : sous la page propre apparaît le suivi des modifications, fautes barrées en rouge, corrections, commentaire jaune dans la marge. Il comprend ce qu'il recevra (deux fichiers, le suivi et la version vierge) et ce qu'une relecture humaine voit : accord avec « en », leur/leurs, espaces insécables, tirets de dialogue, un prénom qui change. Il peut ensuite choisir sa correction (dès 0,007 € par mot, ou 0,013 € avec le style). Sur téléphone : la réglette se glisse au doigt, la page prend tout l'écran. Il remplace le bloc « avant/après » que le site annonce sans le montrer.</div>
+  </div>
+  <div>
+    <div class="page1" aria-label="Aperçu du moment">
+      <div class="lignes page-lignes">
+        <p class="net">Des lettres, Léna en avait reçu des dizaines.<br>Celle-ci, elle la relut trois fois avant de la plier.<br>Il eût fallu répondre le soir même ; elle ne leur<br>avait rien promis.<br>— Tu descends ? cria Paul depuis l'escalier.</p>
+        <p class="suivi">Des lettres, Léna en avait <del data-c="reçu">reçues</del> des dizaines.<br>Celle-ci, elle la relut trois fois avant de la plier.<br>Il <del data-c="eût">eut</del> fallu répondre le soir même ; elle ne <del data-c="leur">leurs</del><br>avait rien promis.<br><del data-c="—">-</del> Tu descends<del data-c="espace insécable">&#8203;</del>? cria <mark>Paul</mark> depuis l'escalier.</p>
+        <span class="regle"></span>
+      </div>
+      <div class="etiq"><span>Suivi des modifications</span><span>Version vierge</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="d d2">
+  <div>
+    <p class="num">Direction 2</p>
+    <h2>Un même texte, quatre états</h2>
+    <p>Un bureau la nuit : fond encre, les pages couleur papier sous la lampe, le vermillon pour les boutons. Les sections utiles (prix, devis, FAQ) passent en fond papier. Titres en Instrument Serif, très grands et unis ; texte en Hanken Grotesk.</p>
+    <div class="sw">
+      <div><i style="background:#121417"></i>#121417 fond encre</div>
+      <div><i style="background:#1C1F24"></i>#1C1F24 second fond</div>
+      <div><i style="background:#F3EEE3"></i>#F3EEE3 papier · 15,9:1 sur l'encre</div>
+      <div><i style="background:#E8542F"></i>#E8542F vermillon · texte encre dessus 5,04:1</div>
+    </div>
+    <div class="meta">
+      <b>Plan</b><span>Ouverture (la page sous la lampe) → le moment, scène épinglée → la relecture humaine → méthode → le devis en 4 chiffres → témoignage → mémoires et thèses → FAQ courte → appel final.</span>
+      <b>Animations</b><span>Intro : la lampe s'allume sur la page. Pages qui glissent sur le bureau, phrases qui se resserrent, folio qui se pose, compteur de prix dans la marge. Voile : glisse.</span>
+      <b>Proche de</b><span>Cool Canyoning (une étape par écran, un instrument qui compte)</span>
+    </div>
+    <div class="moment"><b>Le moment · « Quatre états » · le trajet · scène au défilement, au milieu de l'accueil</b><br>Le visiteur fait défiler et le même extrait de roman passe d'un état à l'autre, un par écran : brut, corrigé en rouge, resserré par le style, mis en page avec son folio, puis ouvert sur une liseuse en EPUB. Il comprend ce que chaque prestation change vraiment au texte, et son prix de départ (0,007 € et 0,013 € par mot, 45 €, 85 € avec l'EPUB). Il peut ensuite demander un devis pour les étapes qu'il veut. Sur téléphone : une page par écran, le prix en bas. Il remplace le bloc des prestations.</div>
+  </div>
+  <div>
+    <div class="etats">
+      <div class="et"><b>Brut</b>Des lettres, Léna en avait reçues des dizaines. Il eut fallu…</div>
+      <div class="et"><b>Corrigé</b>Des lettres, Léna en avait <s>reçues</s> reçu des dizaines. Il <s>eut</s> eût fallu…</div>
+      <div class="et"><b>Stylé</b>Des lettres, Léna en avait reçu des dizaines. Celle-ci, elle la relut trois fois.</div>
+      <div class="et"><b>Mis en page</b>Chapitre premier<br><br>&emsp;Des lettres, Léna en avait reçu des dizaines.<br><br><span style="display:block;text-align:center">— 7 —</span></div>
+      <div class="et liseuse"><span>Des lettres, Léna en avait reçu des dizaines.</span></div>
+    </div>
+    <div class="prix"><span>Votre fichier</span><span>0,007 €/mot</span><span>0,013 €/mot</span><span>45 €</span><span>85 € avec EPUB</span></div>
+    <div class="rail"><i></i></div>
+  </div>
+</section>
+
+<section class="d d3">
+  <div>
+    <p class="num">Direction 3 · le contre-pied</p>
+    <h2>Combien pour mon texte ?</h2>
+    <p>Le bleu du stylo-bille en fond dominant, le jaune du surligneur pour les boutons, des cartes blanches pour tout ce qui se lit. Titres en capitales serrées (Sofia Sans Condensed), texte en Host Grotesk. Autre fond, autre plan, autres titres que les trois dernières maquettes.</p>
+    <div class="sw">
+      <div><i style="background:#1F3FBF"></i>#1F3FBF bleu stylo · blanc dessus 8,33:1</div>
+      <div><i style="background:#FFFFFF"></i>#FFFFFF cartes et sections utiles</div>
+      <div><i style="background:#F2F4FB"></i>#F2F4FB second fond clair</div>
+      <div><i style="background:#FFD23F"></i>#FFD23F surligneur · bleu dessus 5,77:1</div>
+    </div>
+    <div class="meta">
+      <b>Plan</b><span>L'outil d'abord : le moment dans l'ouverture → ce qui est corrigé → deux formules côte à côte → relecture humaine → méthode → témoignage → test d'orthographe en trois questions → appel.</span>
+      <b>Animations</b><span>Intro : un coup de surligneur passe sur le titre. Mots surlignés au défilement, feuillets qui s'empilent, coches qui se tracent, chiffres qui comptent. Voile : vague.</span>
+      <b>Proche de</b><span>Fit-Tri (un outil utile en grand, un seul système)</span>
+    </div>
+    <div class="moment"><b>Le moment · « La pile de feuillets » · l'outil utile · à la main, sur place, dans l'ouverture</b><br>Le visiteur règle le nombre de mots de son texte : la pile de feuillets monte sur le bureau, le prix de départ se calcule (mots × 0,007 €, ou 0,013 € avec le style, plus 10 € de frais de dossier), le délai indicatif s'affiche (4 à 6 semaines pour un roman de 60 000 à 80 000 mots, 2 à 3 semaines pour un mémoire) et le paiement en 3 fois apparaît entre 50 et 2 000 €. Il comprend avant tout contact ce que coûtera sa correction, au minimum. Il peut ensuite envoyer sa demande, le nombre de mots déjà rempli. Sur téléphone : curseur au pouce, total fixé en bas. Il remplace le bloc « Le devis en 4 chiffres ».</div>
+  </div>
+  <div>
+    <div class="outil">
+      <div>
+        <div style="font-size:13px;font-weight:600">Votre texte : 72 000 mots · roman</div>
+        <div class="curseur"><i></i><b></b></div>
+        <div class="chiffre">dès 514 €</div>
+        <small><span class="surligne">correction approfondie</span> · 72 000 × 0,007 € + 10 € de frais de dossier · environ 4 à 6 semaines · ou 3 × 171,33 € avec Alma</small>
+      </div>
+      <div class="pile" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</section>
+<p class="pied">Toutes les palettes ont été mesurées : le texte des boutons dépasse 4,8:1 sur chaque accent. Les prix, délais et conditions viennent du site actuel ; l'extrait de roman et le calcul de l'exemple sont des démonstrations.</p>
+</body>
+</html>

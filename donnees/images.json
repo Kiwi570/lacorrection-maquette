@@ -1,0 +1,814 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/site/logo-sombre.png",
+    "role": "logo",
+    "alt": "La Correction",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "b0c44b14a666314d",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 8982,
+      "logo-480.webp": 18874
+    },
+    "media": "c.media({ nom: 'logo', alt: \"La Correction\", sizes: '240px' })"
+  },
+  "grok/bureau-correcteur": {
+    "nom": "grok/bureau-correcteur",
+    "source": "recu/grok/bureau-correcteur.jpg",
+    "role": "carte-service",
+    "alt": "Bureau du correcteur : un manuscrit imprimé annoté au crayon rouge",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "bab8eeb41a874ba0",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1008
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 23,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/bureau-correcteur-480.webp",
+      "grok/bureau-correcteur-800.webp",
+      "grok/bureau-correcteur-1008.webp"
+    ],
+    "poids": {
+      "grok/bureau-correcteur-480.webp": 24258,
+      "grok/bureau-correcteur-800.webp": 53140,
+      "grok/bureau-correcteur-1008.webp": 75488
+    },
+    "media": "c.media({ nom: 'grok/bureau-correcteur', alt: \"Bureau du correcteur : un manuscrit imprimé annoté au crayon rouge\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/memoires-bandeau": {
+    "nom": "grok/memoires-bandeau",
+    "source": "recu/grok/memoires-bandeau.jpg",
+    "role": "section-fond",
+    "alt": "Mémoires reliés empilés sur une table de lecture",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "476cbff8422ab1a1",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 56%"
+    },
+    "cadrage": "44% 56%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/memoires-bandeau-640.webp",
+      "grok/memoires-bandeau-1280.webp",
+      "grok/memoires-bandeau-1920.webp",
+      "grok/memoires-bandeau-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/memoires-bandeau-640.webp": 15084,
+      "grok/memoires-bandeau-1280.webp": 44862,
+      "grok/memoires-bandeau-1920.webp": 80032,
+      "grok/memoires-bandeau-mobile-640.webp": 28750
+    },
+    "media": "c.media({ nom: 'grok/memoires-bandeau', alt: \"Mémoires reliés empilés sur une table de lecture\", cadrage: '44% 56%', cadrageMobile: '50% 56%', sizes: '100vw' })"
+  },
+  "grok/appel-nuit": {
+    "nom": "grok/appel-nuit",
+    "source": "recu/grok/appel-nuit.jpg",
+    "role": "section-fond",
+    "alt": "Un manuscrit terminé, noué d'un ruban rouge, sous une lampe de bureau",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "6b8a7844b765b6e0",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 58%"
+    },
+    "cadrage": "40% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 84.4,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/appel-nuit-640.webp",
+      "grok/appel-nuit-1280.webp",
+      "grok/appel-nuit-1920.webp",
+      "grok/appel-nuit-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/appel-nuit-640.webp": 12552,
+      "grok/appel-nuit-1280.webp": 34082,
+      "grok/appel-nuit-1920.webp": 57200,
+      "grok/appel-nuit-mobile-640.webp": 12874
+    },
+    "media": "c.media({ nom: 'grok/appel-nuit', alt: \"Un manuscrit terminé, noué d'un ruban rouge, sous une lampe de bureau\", cadrage: '40% 58%', cadrageMobile: '50% 58%', sizes: '100vw' })"
+  },
+  "grok/prestations-ouverture": {
+    "nom": "grok/prestations-ouverture",
+    "source": "recu/grok/prestations-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Du manuscrit annoté à la liseuse : les étapes d'une correction, vues de dessus",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "7ea20bb250ad2dd7",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 59%"
+    },
+    "cadrage": "43% 59%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/prestations-ouverture-640.webp",
+      "grok/prestations-ouverture-1280.webp",
+      "grok/prestations-ouverture-1920.webp",
+      "grok/prestations-ouverture-mobile-640.webp",
+      "grok/prestations-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/prestations-ouverture-640.webp": 20098,
+      "grok/prestations-ouverture-1280.webp": 91960,
+      "grok/prestations-ouverture-1920.webp": 169456,
+      "grok/prestations-ouverture-mobile-640.webp": 49148,
+      "grok/prestations-ouverture-mobile-1080.webp": 104912
+    },
+    "media": "c.media({ nom: 'grok/prestations-ouverture', alt: \"Du manuscrit annoté à la liseuse : les étapes d'une correction, vues de dessus\", cadrage: '43% 59%', cadrageMobile: '50% 59%', sizes: '100vw', priorite: true })"
+  },
+  "grok/prestation-correction": {
+    "nom": "grok/prestation-correction",
+    "source": "recu/grok/prestation-correction.jpg",
+    "role": "carte-service",
+    "alt": "Pointe d'un crayon rouge sur une page imprimée",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "5644f84abbde4f27",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "69% 36%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 77.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "grok/prestation-correction-480.webp",
+      "grok/prestation-correction-640.webp",
+      "grok/prestation-correction-1168.webp"
+    ],
+    "poids": {
+      "grok/prestation-correction-480.webp": 6126,
+      "grok/prestation-correction-640.webp": 8844,
+      "grok/prestation-correction-1168.webp": 21824
+    },
+    "media": "c.media({ nom: 'grok/prestation-correction', alt: \"Pointe d'un crayon rouge sur une page imprimée\", cadrage: '69% 36%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/prestation-style": {
+    "nom": "grok/prestation-style",
+    "source": "recu/grok/prestation-style.jpg",
+    "role": "carte-service",
+    "alt": "Un stylo-plume posé sur un brouillon, une ligne barrée en rouge",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d65ba54c2c1d52db",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "57% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/prestation-style-480.webp",
+      "grok/prestation-style-640.webp",
+      "grok/prestation-style-1168.webp"
+    ],
+    "poids": {
+      "grok/prestation-style-480.webp": 11826,
+      "grok/prestation-style-640.webp": 17908,
+      "grok/prestation-style-1168.webp": 45086
+    },
+    "media": "c.media({ nom: 'grok/prestation-style', alt: \"Un stylo-plume posé sur un brouillon, une ligne barrée en rouge\", cadrage: '57% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/prestation-epub": {
+    "nom": "grok/prestation-epub",
+    "source": "recu/grok/prestation-epub.jpg",
+    "role": "carte-service",
+    "alt": "Une épreuve mise en page à côté d'une liseuse",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "f543601530f72967",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "51% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 86.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/prestation-epub-480.webp",
+      "grok/prestation-epub-640.webp",
+      "grok/prestation-epub-1168.webp"
+    ],
+    "poids": {
+      "grok/prestation-epub-480.webp": 15026,
+      "grok/prestation-epub-640.webp": 23568,
+      "grok/prestation-epub-1168.webp": 62434
+    },
+    "media": "c.media({ nom: 'grok/prestation-epub', alt: \"Une épreuve mise en page à côté d'une liseuse\", cadrage: '51% 38%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/memoires-ouverture": {
+    "nom": "grok/memoires-ouverture",
+    "source": "recu/grok/memoires-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Un mémoire relié à spirale sur une table de bibliothèque",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "a3ca8e11fe339077",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "37% 59%"
+    },
+    "cadrage": "37% 59%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 77.3,
+      "h": 82.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.6,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "sans 1920 px (source de 1152 px de large après recadrage) : agrandie par le navigateur sur les très grands écrans",
+      "agrandie 1,11 fois (source de 1152 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/memoires-ouverture-640.webp",
+      "grok/memoires-ouverture-1280.webp",
+      "grok/memoires-ouverture-mobile-640.webp",
+      "grok/memoires-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/memoires-ouverture-640.webp": 31626,
+      "grok/memoires-ouverture-1280.webp": 81532,
+      "grok/memoires-ouverture-mobile-640.webp": 31626,
+      "grok/memoires-ouverture-mobile-1080.webp": 66896
+    },
+    "media": "c.media({ nom: 'grok/memoires-ouverture', alt: \"Un mémoire relié à spirale sur une table de bibliothèque\", cadrage: '37% 59%', cadrageMobile: '37% 59%', sizes: '100vw', priorite: true })"
+  },
+  "grok/devis-ouverture": {
+    "nom": "grok/devis-ouverture",
+    "source": "recu/grok/devis-ouverture.jpg",
+    "role": "carte-service",
+    "alt": "Une enveloppe ouverte, quelques pages qui en dépassent",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "cc8af0a94ac8deb2",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "55% 42%"
+    },
+    "cadrage": "55% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 6,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/devis-ouverture-480.webp",
+      "grok/devis-ouverture-640.webp",
+      "grok/devis-ouverture-1168.webp",
+      "grok/devis-ouverture-mobile-640.webp",
+      "grok/devis-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/devis-ouverture-480.webp": 23928,
+      "grok/devis-ouverture-640.webp": 38438,
+      "grok/devis-ouverture-1168.webp": 88864,
+      "grok/devis-ouverture-mobile-640.webp": 39884,
+      "grok/devis-ouverture-mobile-1080.webp": 87986
+    },
+    "media": "c.media({ nom: 'grok/devis-ouverture', alt: \"Une enveloppe ouverte, quelques pages qui en dépassent\", cadrage: '55% 50%', cadrageMobile: '55% 42%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/404": {
+    "nom": "grok/404",
+    "source": "recu/grok/404.jpg",
+    "role": "404",
+    "alt": "Une page blanche, un crayon rouge et quelques miettes de gomme",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "897ac7bf8a1005c4",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 27%"
+    },
+    "cadrage": "74% 27%",
+    "sujet": {
+      "x": 34.4,
+      "y": 0,
+      "l": 65.6,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.66,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "grok/404-640.webp",
+      "grok/404-1280.webp",
+      "grok/404-1600.webp",
+      "grok/404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/404-640.webp": 15590,
+      "grok/404-1280.webp": 44424,
+      "grok/404-1600.webp": 61148,
+      "grok/404-mobile-640.webp": 24878
+    },
+    "media": "c.media({ nom: 'grok/404', alt: \"Une page blanche, un crayon rouge et quelques miettes de gomme\", cadrage: '74% 27%', cadrageMobile: '50% 27%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}

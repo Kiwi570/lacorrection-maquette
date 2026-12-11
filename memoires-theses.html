@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Correction de mémoires et de thèses : La Correction</title>
+<meta name="description" content="Mémoires de master, thèses, TFE, mémoires infirmiers, rapports de stage : orthographe, typographie et mise en page, sans toucher au fond. Environ 2 à 3 semaines.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lacorrection-maquette.vercel.app/memoires-theses">
+<style>:root{--fond:#FBFAF7;--texte:#1C1B19;--voile-fond:#ECE7DC;--ouverture-fond:#FBFAF7;--menu-fond:#FBFAF7}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/literata-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/public-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Literata';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Literata secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#FBFAF7">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Correction">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Correction de mémoires et de thèses : La Correction">
+<meta property="og:description" content="Mémoires de master, thèses, TFE, mémoires infirmiers, rapports de stage : orthographe, typographie et mise en page, sans toucher au fond. Environ 2 à 3 semaines.">
+<meta property="og:url" content="https://lacorrection-maquette.vercel.app/memoires-theses">
+<meta property="og:image" content="https://lacorrection-maquette.vercel.app/assets/partage/memoires-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Correction de mémoires et de thèses">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"La Correction","url":"https://lacorrection-maquette.vercel.app/","email":"contact@lacorrection.fr","description":"Correction de manuscrits, de mémoires et de thèses par un correcteur professionnel.","areaServed":["France","Belgique","Suisse","Québec","Canada"],"priceRange":"dès 0,007 € par mot"}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="page" aria-hidden="true"><div class="voile-contenu"><img class="voile-marque" src="/assets/images/logo-240.webp" alt="" width="104" height="36"><span data-voile-libelle>Mémoires et thèses</span><span class="voile-folio">‸</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <p class="ouverture-nom" data-ouverture-objet>La Co<span class="ouverture-insere">r</span>rection</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Correcteur professionnel</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="La Correction" data-libelle="Accueil">
+      <img class="logo-img" src="/assets/images/logo-240.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="116px" alt="" width="116" height="40">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/prestations-tarifs" data-libelle="Prestations et tarifs">Prestations et tarifs</a></li><li><a href="/memoires-theses" data-libelle="Mémoires et thèses" aria-current="page">Mémoires et thèses</a></li><li><a href="/testez-votre-niveau" data-libelle="Testez votre niveau">Testez votre niveau</a></li><li><a href="/devis" data-libelle="Devis et contact">Devis et contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/devis" data-libelle="Devis et contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/prestations-tarifs" class="menu-lien" data-libelle="Prestations et tarifs">Prestations et tarifs</a></li><li style="--i:2"><a href="/memoires-theses" class="menu-lien" data-libelle="Mémoires et thèses" aria-current="page">Mémoires et thèses</a></li><li style="--i:3"><a href="/testez-votre-niveau" class="menu-lien" data-libelle="Testez votre niveau">Testez votre niveau</a></li><li style="--i:4"><a href="/devis" class="menu-lien" data-libelle="Devis et contact">Devis et contact</a></li></ul>
+  <p class="menu-contact"><a href="/devis" class="bouton" data-libelle="Devis et contact">Demander un devis</a></p>
+  <p class="menu-mail"><a href="mailto:contact@lacorrection.fr">contact@lacorrection.fr</a><br>Réponse personnelle sous 24 h ouvrées.</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="m-ouverture" id="debut">
+  <div class="m-ouverture-texte">
+    <p class="surtitre masque-ecran-bas">Mémoires · thèses · TFE · rapports</p>
+    <h1 data-anime="lignes">La forme, sans toucher au fond</h1>
+    <p class="m-intro masque-ecran-bas">Votre jury lira vos idées, pas vos coquilles. Orthographe, grammaire, typographie et mise en page sont reprises selon les normes de votre établissement.</p>
+    <p class="p-actions"><a href="/devis?type=memoire" class="bouton" data-libelle="Devis et contact" data-action-principale>Demander un devis</a></p>
+    <p class="p-info" data-info-cle>Environ 2 à 3 semaines pour un mémoire</p>
+  </div>
+  <figure class="media m-ouverture-media" data-grok data-prioritaire data-iris-centre data-effet="pose" data-ouvre style="--cadrage:50% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/memoires-ouverture-mobile-640.webp 640w, /assets/images/grok/memoires-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 46vw">
+    <img src="/assets/images/grok/memoires-ouverture-1280.webp" srcset="/assets/images/grok/memoires-ouverture-640.webp 640w, /assets/images/grok/memoires-ouverture-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 46vw" alt="Un mémoire relié à spirale sur une table de bibliothèque" width="1280" height="1600" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+</section>
+<section class="travaux conteneur" id="travaux">
+  <div>
+    <h2 data-anime="lignes">Les travaux corrigés</h2>
+    <p data-anime>Tout document universitaire ou professionnel rédigé en français.</p>
+  </div>
+  <ul class="etiquettes" data-anime="cascade" data-visuel><li>Mémoires de master</li><li>Thèses</li><li>TFE</li><li>Mémoires infirmiers</li><li>Rapports de stage</li><li>Dissertations</li><li>Épreuves intégrées</li></ul>
+</section>
+<section class="perimetre fond-papier" id="perimetre">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Ce qui est fait, ce qui ne l&#39;est pas</h2>
+    <div class="perimetre-grille" data-anime="cascade" data-visuel>
+      <div class="perimetre-col perimetre-oui">
+        <h3>Repris</h3>
+        <ul class="coches"><li>Orthographe, grammaire, syntaxe et ponctuation</li><li>Typographie : espaces, guillemets, majuscules, abréviations</li><li>Mise en page : page de garde, table des matières, pagination</li><li>Amélioration stylistique, en option</li></ul>
+      </div>
+      <div class="perimetre-col perimetre-non">
+        <h3>Jamais touché</h3>
+        <ul class="croix"><li>Le fond, les idées et les résultats</li><li>Les sources ne sont pas vérifiées</li><li>Votre plan et votre argumentation</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="normes conteneur" id="normes">
+  <div class="normes-texte">
+    <h2 data-anime="lignes">Les normes de votre établissement</h2>
+    <p data-anime>Joignez le cahier des charges de votre école ou de votre université : ses règles sont appliquées. À défaut, ce sont les conventions typographiques en vigueur.</p>
+    <p class="demo" data-anime>Une page de garde se compose, élément par élément, selon le modèle de l&#39;établissement.</p>
+  </div>
+  <div class="garde" aria-hidden="true" data-visuel>
+    <div class="garde-page" data-garde>
+      <span class="g g1" data-effet="page-de-garde">Nom de l&#39;établissement</span>
+      <span class="g g2" data-effet="page-de-garde">Titre du mémoire</span>
+      <span class="g g3" data-effet="page-de-garde">Sous-titre</span>
+      <span class="g g4" data-effet="page-de-garde">Prénom Nom</span>
+      <span class="g g5" data-effet="page-de-garde">Sous la direction de</span>
+      <span class="g g6" data-effet="page-de-garde">Année universitaire</span>
+    </div>
+  </div>
+</section>
+<section class="delais-m conteneur" id="delais">
+  <div>
+    <h2 data-anime="lignes">Une date de dépôt ? Dites-la dès la demande</h2>
+    <p data-anime>Le devis arrive sous 24 h ouvrables. Comptez environ 2 à 3 semaines pour un mémoire ; une correction urgente est possible, et sa faisabilité est confirmée avec le tarif.</p>
+  </div>
+  <ul class="avis-chiffres" data-anime="cascade" data-visuel>
+    <li><strong>4,9/5</strong><span>note moyenne</span></li>
+    <li><strong>plus de 1 000</strong><span>étudiants et auteurs accompagnés</span></li>
+  </ul>
+</section>
+<section class="fin-courte conteneur" id="fin">
+  <div class="fin-courte-carte fin-courte-carte--ligne">
+    <h2 data-anime="lignes">Votre mémoire, relu avant le jury</h2>
+    <a href="/devis?type=memoire" class="bouton" data-libelle="Devis et contact">Demander un devis pour un mémoire</a>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p><img class="logo-img logo-img--pied" src="/assets/images/logo-240.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="150px" alt="La Correction" width="150" height="52" loading="lazy"></p>
+      <p>Correction de manuscrits, de mémoires et de thèses par un correcteur professionnel, humain, sans sous-traitance.</p>
+      <p><a href="mailto:contact@lacorrection.fr">contact@lacorrection.fr</a><br>Réponse personnelle sous 24 h ouvrées.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/prestations-tarifs" data-libelle="Prestations et tarifs">Prestations et tarifs</a></li><li><a href="/memoires-theses" data-libelle="Mémoires et thèses" aria-current="page">Mémoires et thèses</a></li><li><a href="/testez-votre-niveau" data-libelle="Testez votre niveau">Testez votre niveau</a></li><li><a href="/devis" data-libelle="Devis et contact">Devis et contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Bon à savoir</strong></p>
+      <ul class="pied-infos">
+        <li>France, Belgique, Suisse, Québec, Canada : tout se fait à distance, par écrit.</li>
+        <li>Carte bancaire, PayPal ou virement ; 2, 3 ou 4 fois sans frais avec Alma, de 50 à 2 000 €.</li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité · Conditions générales : à compléter</p><p>Maquette : formulaires simulés, rien n&#39;est envoyé.</p><p>© La Correction</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:contact@lacorrection.fr">Écrire</a>
+  <a href="/devis" class="bouton" data-libelle="Devis et contact">Demander un devis</a>
+</div>
+</body>
+</html>
