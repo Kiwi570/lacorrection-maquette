@@ -136,8 +136,8 @@
       "audit": {
         "niveau": "",
         "echecsPremierPassage": 3,
-        "passes": 7,
-        "minutesDePasses": 44,
+        "passes": 8,
+        "minutesDePasses": 63,
         "relances": 0,
         "corrections": [],
         "passesNotees": [
@@ -249,6 +249,19 @@
             "minutes": 1.1,
             "echecs": 0,
             "aRegarder": 2,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261211-145357-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-11T14:53:57+01:00",
+            "fin": "2026-12-11T15:13:48+01:00",
+            "minutes": 19.8,
+            "echecs": 0,
+            "aRegarder": 10,
             "statut": "complet",
             "parControle": {}
           }
