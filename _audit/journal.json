@@ -278,6 +278,109 @@
       },
       "effetsRetires": [],
       "notes": ""
+    },
+    {
+      "version": 2,
+      "skill": "v11.2.4",
+      "perimetre": [],
+      "etapes": [
+        {
+          "etape": "v2 : plan et document Grok",
+          "budget": 0,
+          "debut": "2026-12-11T15:38:41+01:00",
+          "fin": "2026-12-11T15:38:50+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "v2 : construction de l'accueil",
+          "budget": 0,
+          "debut": "2026-12-11T15:38:50+01:00",
+          "fin": "2026-12-11T15:52:25+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "v2 : aperçu de l'accueil",
+          "budget": 0,
+          "debut": "2026-12-11T15:52:25+01:00",
+          "fin": "2026-12-11T15:55:58+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "v2 : audit standard et corrections",
+          "budget": 0,
+          "debut": "2026-12-11T15:55:58+01:00",
+          "fin": "2026-12-11T16:14:06+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "v2 : livraison",
+          "budget": 0,
+          "debut": "2026-12-11T16:14:06+01:00",
+          "fin": "2026-12-11T16:14:13+01:00",
+          "horloge": true
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "images Grok de la v2",
+          "debut": "2026-12-11T15:41:06+01:00",
+          "fin": "2026-12-11T15:51:47+01:00",
+          "horloge": true
+        }
+      ],
+      "allersRetours": 0,
+      "modules": [],
+      "moment": {
+        "famille": "",
+        "phrase": "",
+        "forme": "",
+        "avance": "",
+        "minutes": 0
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "",
+        "echecsPremierPassage": 0,
+        "passes": 2,
+        "minutesDePasses": 18,
+        "relances": 0,
+        "corrections": [],
+        "passesNotees": [
+          {
+            "id": "20261211-155558-standard",
+            "niveau": "standard",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-11T15:55:58+01:00",
+            "fin": "2026-12-11T16:12:28+01:00",
+            "minutes": 16.5,
+            "echecs": 0,
+            "aRegarder": 10,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261211-161243-complet-cible-partiel",
+            "niveau": "complet",
+            "pages": "/",
+            "etapes": "mesures,ecran",
+            "debut": "2026-12-11T16:12:43+01:00",
+            "fin": "2026-12-11T16:13:54+01:00",
+            "minutes": 1.2,
+            "echecs": 0,
+            "aRegarder": 1,
+            "statut": "complet",
+            "parControle": {}
+          }
+        ],
+        "premierPassage": {
+          "id": "20261211-155558-standard",
+          "echecs": 0,
+          "parControle": {}
+        }
+      },
+      "effetsRetires": [],
+      "notes": ""
     }
   ]
 }

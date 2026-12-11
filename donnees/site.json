@@ -2,7 +2,7 @@
   "nom": "La Correction",
   "adresse": "https://lacorrection-maquette.vercel.app",
   "siteActuel": "www.lacorrection.fr",
-  "version": 1,
+  "version": 2,
   "langues": ["fr"],
   "navigation": ["accueil", "prestations", "memoires", "test", "devis"],
   "actionEntete": { "page": "devis" },

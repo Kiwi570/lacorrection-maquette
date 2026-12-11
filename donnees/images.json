@@ -810,5 +810,302 @@
       "grok/404-mobile-640.webp": 24878
     },
     "media": "c.media({ nom: 'grok/404', alt: \"Une page blanche, un crayon rouge et quelques miettes de gomme\", cadrage: '74% 27%', cadrageMobile: '50% 27%', sizes: '100vw', ratio: '16 / 9' })"
+  },
+  "grok/accueil-hero": {
+    "nom": "grok/accueil-hero",
+    "source": "recu/grok/accueil-hero.jpg",
+    "role": "ouverture",
+    "alt": "Le bureau du correcteur au petit matin : un manuscrit imprimé, un crayon rouge, une lampe allumée",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "21c6b8d0d17f22b0",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "62% 66%"
+    },
+    "cadrage": "67% 57%",
+    "sujet": {
+      "x": 18.8,
+      "y": 5.6,
+      "l": 81.2,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-hero-640.webp",
+      "grok/accueil-hero-1280.webp",
+      "grok/accueil-hero-1920.webp",
+      "grok/accueil-hero-mobile-640.webp",
+      "grok/accueil-hero-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-hero-640.webp": 17228,
+      "grok/accueil-hero-1280.webp": 54458,
+      "grok/accueil-hero-1920.webp": 97200,
+      "grok/accueil-hero-mobile-640.webp": 36566,
+      "grok/accueil-hero-mobile-1080.webp": 77178
+    },
+    "media": "c.media({ nom: 'grok/accueil-hero', alt: \"Le bureau du correcteur au petit matin : un manuscrit imprimé, un crayon rouge, une lampe allumée\", cadrage: '67% 57%', cadrageMobile: '62% 66%', sizes: '100vw', priorite: true })"
+  },
+  "grok/accueil-pile": {
+    "nom": "grok/accueil-pile",
+    "source": "recu/grok/accueil-pile.jpg",
+    "role": "carte-service",
+    "alt": "Cinq piles de pages imprimées tenues par des pinces, un crayon rouge devant",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b815b6b222bb98aa",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "39% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 248,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/accueil-pile-480.webp",
+      "grok/accueil-pile-640.webp",
+      "grok/accueil-pile-1168.webp"
+    ],
+    "poids": {
+      "grok/accueil-pile-480.webp": 24970,
+      "grok/accueil-pile-640.webp": 40362,
+      "grok/accueil-pile-1168.webp": 97208
+    },
+    "media": "c.media({ nom: 'grok/accueil-pile', alt: \"Cinq piles de pages imprimées tenues par des pinces, un crayon rouge devant\", cadrage: '39% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/accueil-livre": {
+    "nom": "grok/accueil-livre",
+    "source": "recu/grok/accueil-livre.jpg",
+    "role": "carte-service",
+    "alt": "Un roman fraîchement imprimé, ouvert, un ruban rouge entre les pages",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "ea0660da2b895572",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 109,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/accueil-livre-480.webp",
+      "grok/accueil-livre-640.webp",
+      "grok/accueil-livre-1168.webp"
+    ],
+    "poids": {
+      "grok/accueil-livre-480.webp": 21074,
+      "grok/accueil-livre-640.webp": 35012,
+      "grok/accueil-livre-1168.webp": 82952
+    },
+    "media": "c.media({ nom: 'grok/accueil-livre', alt: \"Un roman fraîchement imprimé, ouvert, un ruban rouge entre les pages\", cadrage: '48% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/accueil-crayon": {
+    "nom": "grok/accueil-crayon",
+    "source": "recu/grok/accueil-crayon.jpg",
+    "role": "carte-service",
+    "alt": "Un crayon rouge et une gomme sur une feuille de questions",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d945305fd002ba7c",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "66% 41%",
+    "sujet": {
+      "x": 9.1,
+      "y": 0,
+      "l": 86.4,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/accueil-crayon-480.webp",
+      "grok/accueil-crayon-640.webp",
+      "grok/accueil-crayon-1168.webp"
+    ],
+    "poids": {
+      "grok/accueil-crayon-480.webp": 17158,
+      "grok/accueil-crayon-640.webp": 26528,
+      "grok/accueil-crayon-1168.webp": 63480
+    },
+    "media": "c.media({ nom: 'grok/accueil-crayon', alt: \"Un crayon rouge et une gomme sur une feuille de questions\", cadrage: '66% 41%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
   }
 }

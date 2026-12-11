@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-11T12:39:37.405Z",
+  "date": "2026-12-11T14:51:50.974Z",
   "plan": "/home/claude/lacorrection-maquette/plan-images.json",
-  "attendus": 10,
-  "recus": 10,
+  "attendus": 15,
+  "recus": 15,
   "planches": [
     "planche.jpg"
   ],
@@ -11,7 +11,7 @@
   "a_regenerer": [],
   "images": [
     {
-      "nom": "bureau-correcteur",
+      "nom": "grok/bureau-correcteur",
       "attendu": "bureau-correcteur.jpg",
       "fichier": "bureau-correcteur.jpg",
       "priorite": "Indispensable",
@@ -29,7 +29,7 @@
       }
     },
     {
-      "nom": "memoires-bandeau",
+      "nom": "grok/memoires-bandeau",
       "attendu": "memoires-bandeau.jpg",
       "fichier": "memoires-bandeau.jpg",
       "priorite": "Indispensable",
@@ -47,7 +47,7 @@
       }
     },
     {
-      "nom": "appel-nuit",
+      "nom": "grok/appel-nuit",
       "attendu": "appel-nuit.jpg",
       "fichier": "appel-nuit.jpg",
       "priorite": "Conseillée",
@@ -65,7 +65,7 @@
       }
     },
     {
-      "nom": "prestations-ouverture",
+      "nom": "grok/prestations-ouverture",
       "attendu": "prestations-ouverture.jpg",
       "fichier": "prestations-ouverture.jpg",
       "priorite": "Indispensable",
@@ -83,7 +83,7 @@
       }
     },
     {
-      "nom": "prestation-correction",
+      "nom": "grok/prestation-correction",
       "attendu": "prestation-correction.jpg",
       "fichier": "prestation-correction.jpg",
       "priorite": "Conseillée",
@@ -101,7 +101,7 @@
       }
     },
     {
-      "nom": "prestation-style",
+      "nom": "grok/prestation-style",
       "attendu": "prestation-style.jpg",
       "fichier": "prestation-style.jpg",
       "priorite": "Conseillée",
@@ -119,7 +119,7 @@
       }
     },
     {
-      "nom": "prestation-epub",
+      "nom": "grok/prestation-epub",
       "attendu": "prestation-epub.jpg",
       "fichier": "prestation-epub.jpg",
       "priorite": "Conseillée",
@@ -137,7 +137,7 @@
       }
     },
     {
-      "nom": "memoires-ouverture",
+      "nom": "grok/memoires-ouverture",
       "attendu": "memoires-ouverture.jpg",
       "fichier": "memoires-ouverture.jpg",
       "priorite": "Indispensable",
@@ -155,7 +155,7 @@
       }
     },
     {
-      "nom": "devis-ouverture",
+      "nom": "grok/devis-ouverture",
       "attendu": "devis-ouverture.jpg",
       "fichier": "devis-ouverture.jpg",
       "priorite": "Conseillée",
@@ -173,7 +173,7 @@
       }
     },
     {
-      "nom": "404",
+      "nom": "grok/404",
       "attendu": "404.jpg",
       "fichier": "404.jpg",
       "priorite": "Conseillée",
@@ -183,6 +183,97 @@
       ],
       "largeur": 1792,
       "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/accueil-hero",
+      "attendu": "accueil-hero.jpg",
+      "fichier": "accueil-hero.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/accueil-hero",
+      "mobile": true,
+      "attendu": "accueil-hero-mobile.jpg",
+      "fichier": "accueil-hero-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/accueil-pile",
+      "attendu": "accueil-pile.jpg",
+      "fichier": "accueil-pile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/accueil-livre",
+      "attendu": "accueil-livre.jpg",
+      "fichier": "accueil-livre.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/accueil-crayon",
+      "attendu": "accueil-crayon.jpg",
+      "fichier": "accueil-crayon.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
       "boites": [],
       "mains": {
         "annoncees": true,

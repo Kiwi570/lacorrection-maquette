@@ -1,7 +1,7 @@
 /* Effets propres à La Correction. Le socle gère l'ouverture, les transitions, l'en-tête, les boucles et la
    bibliothèque d'effets ; ici : le moment de l'accueil (la réglette), l'intro, et les petites animations du métier.
    Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, quand, versObjet, etat } from './socle/index.js?v=1';
+import { demarrer, quand, versObjet, etat, boucle } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -110,7 +110,7 @@ function reglette() {
 
 /* ——— Ouverture de l'accueil ——— */
 function ouvertureAccueil(tl, t0) {
-  const s = $('.ouverture');
+  const s = $('.hero-accueil');
   if (!s || !gsap) return;
   const lignes = $$('.o-ligne > span', s), autres = $$('.o-apparait', s);
   const fin = () => { s.classList.add('o-fini'); gsap.set([...lignes, ...autres], { clearProps: 'transform,opacity' }); };
@@ -118,6 +118,37 @@ function ouvertureAccueil(tl, t0) {
   anim.fromTo(lignes, { yPercent: 118 }, { yPercent: 0, duration: 0.9, stagger: 0.12, ease: 'power3.out' }, 0)
     .fromTo(autres, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.6, stagger: 0.08, ease: 'power2.out' }, 0.25);
   if (tl) tl.add(anim, t0); else anim.delay(t0 || 0);
+}
+
+/* ——— Le hero : la photo respire, et la poussière danse dans la lumière de la fenêtre ——— */
+function heroVivant() {
+  const s = $('.hero-accueil');
+  if (!s) return;
+  const img = $('.hero-media img', s);
+  if (img) img.setAttribute('data-effet', 'respiration');
+  quand('pret', () => {
+    if (!gsap || !img) return;
+    const r = gsap.fromTo(img, { scale: 1 }, { scale: 1.07, duration: 9, ease: 'sine.inOut', yoyo: true, repeat: -1 });
+    new IntersectionObserver(([e]) => (e.isIntersecting ? r.resume() : r.pause())).observe(s);
+  });
+  const cv = $('[data-poussiere]', s);
+  if (!cv) return;
+  const ctx = cv.getContext('2d');
+  let W = 0, H = 0;
+  const taille = () => { W = cv.width = Math.round(cv.clientWidth); H = cv.height = Math.round(cv.clientHeight); };
+  taille(); new ResizeObserver(taille).observe(cv);
+  const mobile = matchMedia('(max-width: 860px)').matches;
+  const grains = Array.from({ length: mobile ? 22 : 46 }, () => ({ x: Math.random(), y: Math.random(), r: 0.6 + Math.random() * 1.6, v: 0.006 + Math.random() * 0.014, p: Math.random() * 6.28, a: 0.25 + Math.random() * 0.5 }));
+  boucle(cv, (dt, t) => {
+    ctx.clearRect(0, 0, W, H);
+    for (const g of grains) {
+      g.y -= g.v * dt; if (g.y < -0.02) { g.y = 1.02; g.x = Math.random(); }
+      const x = (mobile ? 0.1 + g.x * 0.8 : 0.5 + g.x * 0.48) * W + Math.sin(t * 0.6 + g.p) * 8, y = (mobile ? 0.45 + g.y * 0.55 : g.y) * H;
+      ctx.globalAlpha = g.a * (0.6 + 0.4 * Math.sin(t * 1.3 + g.p));
+      ctx.fillStyle = '#FFF4D6';
+      ctx.beginPath(); ctx.arc(x, y, g.r, 0, 6.283); ctx.fill();
+    }
+  });
 }
 
 /* ——— Petites animations du métier ——— */
@@ -362,7 +393,7 @@ function deuxFichiers() {
 /* ——— Démarrage ——— */
 demarrer({
   preparer() {
-    reglette();
+    reglette(); heroVivant();
     pointsDeConduite(); rature(); cercles(); feuilleEnvolee(); guillemets(); soulignement(); miniTest();
     quiz(); devis(); pageDeGarde(); deuxFichiers();
     /* Largeur réelle de la lettre insérée dans le nom de l'intro. */
@@ -384,11 +415,11 @@ demarrer({
     tl.fromTo('.ouverture-trait', { scaleX: 0 }, { scaleX: 1, duration: 0.55 }, 0.55)
       .to('.ouverture-ligne, .ouverture-trait', { opacity: 0, duration: 0.25 }, 1.05);
     versObjet(tl, { a: 1.1, duree: 0.5, ouverture: 0.75 });
-    if ($('.ouverture')) ouvertureAccueil(tl, 1.55); else ouverturePage(tl, 1.5);
+    if ($('.hero-accueil')) ouvertureAccueil(tl, 1.55); else ouverturePage(tl, 1.5);
     return tl;
   },
   etatFinal() {
-    const s = $('.ouverture');
+    const s = $('.hero-accueil');
     if (s) s.classList.add('o-fini');
     $$('.sommaire-liste').forEach((x) => x.classList.add('sl-fini'));
     $$('.humain-titre').forEach((x) => x.classList.add('rature-faite'));
@@ -398,5 +429,5 @@ demarrer({
     $$('.garde-page').forEach((x) => x.classList.add('garde-faite'));
     if (gsap) gsap.set('.o-ligne > span, .o-apparait', { clearProps: 'transform,opacity' });
   },
-  arrivee() { if ($('.ouverture')) ouvertureAccueil(null, 0.15); else ouverturePage(null, 0.1); },
+  arrivee() { if ($('.hero-accueil')) ouvertureAccueil(null, 0.15); else ouverturePage(null, 0.1); },
 });

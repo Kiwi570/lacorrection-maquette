@@ -147,5 +147,60 @@
   "consigne_scene": "A single blank cream sheet of paper on a pale oak desk, a red pencil with its eraser end worn down lying across it, a few eraser crumbs scattered on the page, the right half of the frame filled with the page, soft window light, a gentle touch of humour",
   "alt": "Une page blanche, un crayon rouge et quelques miettes de gomme",
   "beaute": 4
+ },
+ {
+  "source": "recu/grok/accueil-hero.jpg",
+  "source_mobile": "recu/grok/accueil-hero-mobile.jpg",
+  "nom": "grok/accueil-hero",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "zone_texte": "gauche",
+  "mobile": "9:16",
+  "page": "Accueil",
+  "emplacement": "Grande image d'ouverture, plein écran, titre posé à gauche",
+  "priorite": "Indispensable",
+  "gabarit": "ouverture",
+  "consigne_scene": "Wide cinematic view of a writer's study in early morning: on a long pale oak desk by a tall window on the right, a thick printed manuscript stacked neatly with a red pencil resting across it, a few loose pages, a cup of black coffee, a brass desk lamp softly lit, dried grasses in a stoneware vase, warm golden window light raking across the desk, all objects in the right half of the frame, the left half a calm, softly blurred warm ivory plaster wall with gentle light, nobody",
+  "alt": "Le bureau du correcteur au petit matin : un manuscrit imprimé, un crayon rouge, une lampe allumée",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/accueil-pile.jpg",
+  "nom": "grok/accueil-pile",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "Accueil",
+  "emplacement": "Sommaire des prestations, grande image sous le titre",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "consigne_scene": "Five neat stacks of printed pages of different heights on a pale oak table, each held by a black binder clip, a single red pencil lying in front of them, three-quarter view from slightly above, soft daylight from a window on the left, calm and minimal, nobody",
+  "alt": "Cinq piles de pages imprimées tenues par des pinces, un crayon rouge devant",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/accueil-livre.jpg",
+  "nom": "grok/accueil-livre",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "Accueil",
+  "emplacement": "Avis de Claire P., grande image à gauche de la citation",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "consigne_scene": "A freshly printed paperback novel lying open on cream linen, its pages gently fanning, a thin red ribbon bookmark across the page, soft side window light, shallow depth of field, the printed lines blurred and unreadable, a cup of tea out of focus behind, calm and proud mood, nobody",
+  "alt": "Un roman fraîchement imprimé, ouvert, un ruban rouge entre les pages",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/accueil-crayon.jpg",
+  "nom": "grok/accueil-crayon",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "Accueil",
+  "emplacement": "Question du test, image à côté de la carte",
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "consigne_scene": "Close-up of a sharpened red pencil and a soft pink eraser lying on a sheet of cream paper printed with empty square answer boxes, a few eraser crumbs, warm raking light, shallow depth of field, playful and precise mood, nobody",
+  "alt": "Un crayon rouge et une gomme sur une feuille de questions",
+  "beaute": 4
  }
 ]

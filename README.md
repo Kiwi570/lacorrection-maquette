@@ -1,11 +1,11 @@
-# La Correction — maquette v1
+# La Correction — maquette v2
 
 Maquette du futur site de La Correction (www.lacorrection.fr), direction « Le texte reste le vôtre ».
 En ligne : https://lacorrection-maquette.vercel.app (non indexée par Google).
 
 ## Pages
 
-- **Accueil** : le moment (une page de roman et sa réglette, qui montre le suivi des modifications), les cinq prestations en sommaire, le correcteur, la méthode en quatre temps, le devis en quatre chiffres, l'avis de Claire P., les mémoires et thèses, une question du test, une FAQ courte, l'appel final.
+- **Accueil** : un hero photo plein écran, puis le moment (une page de roman et sa réglette, qui montre le suivi des modifications), les cinq prestations en sommaire, le correcteur, la méthode en quatre temps, le devis en quatre chiffres, l'avis de Claire P., les mémoires et thèses, une question du test, une FAQ courte, l'appel final.
 - **Prestations et tarifs** : les cinq prestations, les deux fichiers livrés, frais, délais et paiement, la FAQ (13 questions).
 - **Mémoires et thèses** : travaux corrigés, ce qui est fait et ce qui ne l'est pas, normes de l'établissement, délais.
 - **Testez votre niveau** : 8 questions de démonstration avec explication, score et bilan.
@@ -31,7 +31,7 @@ Pages du site actuel non reprises dans la v1 (disponibles en v2) : Articles et c
 
 ## Illustrations générées
 
-Dix images ont été créées par IA (Grok) : bureau du correcteur, mémoires reliés, appel final, ouverture des prestations, trois images de fiches, ouverture des mémoires, enveloppe du devis, page 404. Chacune porte la mention « Illustration générée », **à garder sur le site final**. Aucune ne montre une personne, un lieu réel, un produit ou un document du client.
+Quinze images ont été créées par IA (Grok) : hero de l'accueil (ordinateur et téléphone), bureau du correcteur, pile de manuscrits, roman imprimé, crayon et gomme, mémoires reliés, appel final, ouverture des prestations, trois images de fiches, ouverture des mémoires, enveloppe du devis, page 404. Chacune porte la mention « Illustration générée », **à garder sur le site final**. Aucune ne montre une personne, un lieu réel, un produit ou un document du client.
 
 L'extrait de roman de l'accueil (Léna, Paul) et les huit questions du test sont écrits pour la maquette ; ils sont signalés comme démonstration à l'écran.
 

@@ -74,7 +74,8 @@
       "texte": "Chaque faute, coquille et maladresse est reprise, ligne à ligne, par un correcteur humain. Votre voix, elle, ne bouge pas.",
       "action": "Demander un devis",
       "action2": "Voir les tarifs",
-      "info": "Devis gratuit sous 24 h ouvrables, sans envoyer votre texte"
+      "info": "Devis gratuit sous 24 h ouvrables, sans envoyer votre texte",
+      "alt": "Le bureau du correcteur au petit matin : un manuscrit imprimé, un crayon rouge, une lampe allumée"
     },
     "moment": {
       "titre": "Une page corrigée : faites glisser la réglette",
@@ -87,13 +88,17 @@
       "chapitre": "Chapitre 3",
       "folio": "— 41 —",
       "legende": "Vous recevez les deux fichiers : le suivi (corrections en rouge, commentaires en jaune) et la version vierge, prête à envoyer.",
-      "note": "Extrait de démonstration, écrit pour la maquette."
+      "note": "Extrait de démonstration, écrit pour la maquette.",
+      "surtitre": "Ce que vous recevez",
+      "titreVisible": "Sous la page propre, chaque correction.",
+      "intro": "À gauche de la réglette, le suivi des modifications de votre fichier Word ; à droite, la version vierge, prête à envoyer. Rien n'est réécrit sans que vous le voyiez."
     },
     "sommaire": {
       "titre": "Cinq prestations, un seul niveau d'exigence",
       "texte": "Chaque prestation se commande seule. Le prix du devis dépend du volume : la grille est dégressive.",
       "frais": "Frais de dossier : 10 € par commande.",
-      "lien": "Le détail des prestations"
+      "lien": "Le détail des prestations",
+      "alt": "Cinq piles de pages imprimées tenues par des pinces, un crayon rouge devant"
     },
     "humain": {
       "titre1": "Relu par un correcteur,",
@@ -129,7 +134,8 @@
       "note": "4,9/5",
       "noteLegende": "sur Trustpilot",
       "auteurs": "plus de 1 000",
-      "auteursLegende": "auteurs et étudiants accompagnés"
+      "auteursLegende": "auteurs et étudiants accompagnés",
+      "alt": "Un roman fraîchement imprimé, ouvert, un ruban rouge entre les pages"
     },
     "memoires": {
       "surtitre": "Mémoires, thèses, TFE",
@@ -148,7 +154,8 @@
       "bon": "Bien vu : « relevé ».",
       "rate": "Raté : c'est « relevé ».",
       "explication": "Avec le pronom « en », le participe passé conjugué avec « avoir » reste en général invariable.",
-      "lien": "Faire le test"
+      "lien": "Faire le test",
+      "alt": "Un crayon rouge et une gomme sur une feuille de questions"
     },
     "faq": {
       "titre": "Questions fréquentes",

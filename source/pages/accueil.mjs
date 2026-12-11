@@ -2,7 +2,7 @@
    découvre le suivi des modifications. Ordre des sections : ce que le visiteur cherche, dans l'ordre (relevé). */
 import { html, brut } from '../../outils/gabarit.mjs';
 
-export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'grok/bureau-correcteur-800.webp' };
+export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'grok/accueil-hero-1280.webp' };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -21,9 +21,11 @@ const calque = (c, nom) => c.donnees.moment.paragraphes.map((p) => html`<p>${p.m
 const corrections = (c) => c.donnees.moment.paragraphes.flat().filter((j) => typeof j === 'object');
 
 export default (c) => html`
-<section class="ouverture" id="debut" data-moment data-effet="reglette">
-  <div class="ouverture-texte">
-    <p class="surtitre masque-ecran-bas">${c.t('accueil.ouverture.surtitre')}</p>
+<section class="hero-accueil" id="debut">
+  ${c.media({ nom: 'grok/accueil-hero', alt: c.s('accueil.ouverture.alt'), cadrage: '68% 55%', cadrageMobile: '50% 70%', priorite: true, classe: 'hero-media', sizes: '100vw', attrs: 'data-iris-centre data-fx="parallaxe" data-fx-force="8"' })}
+  <canvas class="hero-poussiere" data-poussiere aria-hidden="true" data-audit-ignorer></canvas>
+  <div class="hero-texte">
+    <p class="surtitre o-apparait masque-ecran-bas">${c.t('accueil.ouverture.surtitre')}</p>
     <h1 class="ouverture-titre" data-anime="gsap"><span class="o-ligne"><span>${c.t('accueil.ouverture.titre1')}</span></span> <span class="o-ligne"><span><em>${c.t('accueil.ouverture.titre2')}</em></span></span></h1>
     <p class="ouverture-intro o-apparait masque-ecran-bas">${c.t('accueil.ouverture.texte')}</p>
     <p class="ouverture-actions o-apparait">
@@ -32,10 +34,17 @@ export default (c) => html`
     </p>
     <p class="ouverture-info o-apparait" data-info-cle>${c.t('accueil.ouverture.info')}</p>
   </div>
+</section>
+
+<section class="moment" id="page-corrigee" data-moment data-effet="reglette">
+  <div class="moment-texte">
+    <p class="surtitre">${c.t('accueil.moment.surtitre')}</p>
+    <h2 data-anime="lignes">${c.t('accueil.moment.titreVisible')}</h2>
+    <p data-anime>${c.t('accueil.moment.intro')}</p>
+  </div>
 
   <div class="feuille-zone">
-    <h2 class="visuellement-cache">${c.t('accueil.moment.titre')}</h2>
-    <div class="feuille" data-feuille data-iris-centre data-visuel>
+    <div class="feuille" data-feuille data-visuel>
       <div class="feuille-etiquettes" aria-hidden="true"><span class="et-suivi">${c.t('accueil.moment.suivi')}</span><span class="et-vierge">${c.t('accueil.moment.vierge')}</span></div>
       <div class="feuille-corps">
         <p class="feuille-chapitre">${c.t('accueil.moment.chapitre')}</p>
@@ -64,6 +73,7 @@ export default (c) => html`
   <div class="sommaire-tete">
     <h2 data-anime="lignes">${c.t('accueil.sommaire.titre')}</h2>
     <p data-anime>${c.t('accueil.sommaire.texte')}</p>
+    ${c.media({ nom: 'grok/accueil-pile', alt: c.s('accueil.sommaire.alt'), cadrage: '50% 55%', classe: 'sommaire-media', sizes: '(max-width: 860px) 100vw, 32vw', attrs: 'data-anime="rideau"' })}
   </div>
   <ol class="sommaire-liste" data-visuel data-effet="points-de-conduite">
     ${c.donnees.prestations.map((p, i) => html`<li style="--i:${i}">
@@ -120,14 +130,17 @@ export default (c) => html`
 </section>
 
 <section class="avis conteneur" id="avis">
-  <figure class="avis-citation" data-effet="guillemets">
-    <blockquote><span class="gu gu-o" aria-hidden="true">«</span><p>${c.t('accueil.avis.citation')}</p><span class="gu gu-f" aria-hidden="true">»</span></blockquote>
-    <figcaption>${c.t('accueil.avis.auteur')}, ${c.t('accueil.avis.date')}</figcaption>
-  </figure>
-  <ul class="avis-chiffres" data-anime="cascade" data-visuel>
-    <li><strong>${c.t('accueil.avis.note')}</strong><span>${c.t('accueil.avis.noteLegende')}</span></li>
-    <li><strong>${c.t('accueil.avis.auteurs')}</strong><span>${c.t('accueil.avis.auteursLegende')}</span></li>
-  </ul>
+  ${c.media({ nom: 'grok/accueil-livre', alt: c.s('accueil.avis.alt'), cadrage: '50% 50%', classe: 'avis-media', sizes: '(max-width: 860px) 100vw, 38vw', attrs: 'data-fx="parallaxe"' })}
+  <div class="avis-corps">
+    <figure class="avis-citation" data-effet="guillemets">
+      <blockquote><span class="gu gu-o" aria-hidden="true">«</span><p>${c.t('accueil.avis.citation')}</p><span class="gu gu-f" aria-hidden="true">»</span></blockquote>
+      <figcaption>${c.t('accueil.avis.auteur')}, ${c.t('accueil.avis.date')}</figcaption>
+    </figure>
+    <ul class="avis-chiffres" data-anime="cascade" data-visuel>
+      <li><strong>${c.t('accueil.avis.note')}</strong><span>${c.t('accueil.avis.noteLegende')}</span></li>
+      <li><strong>${c.t('accueil.avis.auteurs')}</strong><span>${c.t('accueil.avis.auteursLegende')}</span></li>
+    </ul>
+  </div>
 </section>
 
 <section class="bande-memoires" id="memoires">
@@ -144,6 +157,7 @@ export default (c) => html`
   <div class="mini-test-tete">
     <h2 data-anime="lignes">${c.t('accueil.test.titre')}</h2>
     <p data-anime>${c.t('accueil.test.texte')}</p>
+    ${c.media({ nom: 'grok/accueil-crayon', alt: c.s('accueil.test.alt'), cadrage: '50% 55%', classe: 'mini-test-media', sizes: '(max-width: 860px) 100vw, 30vw', attrs: 'data-anime="rideau"' })}
   </div>
   <div class="mini-test-carte" data-mini-test data-anime data-effet="mini-test" data-visuel data-bon="${c.s('accueil.test.bon')}" data-rate="${c.s('accueil.test.rate')}">
     <p class="mt-phrase">${c.t('accueil.test.phrase1')} <span class="mt-trou" data-mt-trou>…</span> ${c.t('accueil.test.phrase2')}</p>

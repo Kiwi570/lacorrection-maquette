@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/literata-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/public-sans-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Literata';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Literata secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Public Sans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#FBFAF7">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -106,9 +106,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="menu-mail"><a href="mailto:contact@lacorrection.fr">contact@lacorrection.fr</a><br>Réponse personnelle sous 24 h ouvrées.</p>
 </div>
 <main id="contenu" tabindex="-1">
-<section class="ouverture" id="debut" data-moment data-effet="reglette">
-  <div class="ouverture-texte">
-    <p class="surtitre masque-ecran-bas">Correcteur professionnel · romans, mémoires, thèses</p>
+<section class="hero-accueil" id="debut">
+  <figure class="media hero-media" data-grok data-prioritaire data-iris-centre data-fx="parallaxe" data-fx-force="8" style="--cadrage:68% 55%;--cadrage-mobile:50% 70%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-hero-mobile-640.webp 640w, /assets/images/grok/accueil-hero-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/accueil-hero-1280.webp" srcset="/assets/images/grok/accueil-hero-640.webp 640w, /assets/images/grok/accueil-hero-1280.webp 1280w, /assets/images/grok/accueil-hero-1920.webp 1920w" sizes="100vw" alt="Le bureau du correcteur au petit matin : un manuscrit imprimé, un crayon rouge, une lampe allumée" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <canvas class="hero-poussiere" data-poussiere aria-hidden="true" data-audit-ignorer></canvas>
+  <div class="hero-texte">
+    <p class="surtitre o-apparait masque-ecran-bas">Correcteur professionnel · romans, mémoires, thèses</p>
     <h1 class="ouverture-titre" data-anime="gsap"><span class="o-ligne"><span>Le texte reste</span></span> <span class="o-ligne"><span><em>le vôtre.</em></span></span></h1>
     <p class="ouverture-intro o-apparait masque-ecran-bas">Chaque faute, coquille et maladresse est reprise, ligne à ligne, par un correcteur humain. Votre voix, elle, ne bouge pas.</p>
     <p class="ouverture-actions o-apparait">
@@ -117,9 +123,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </p>
     <p class="ouverture-info o-apparait" data-info-cle>Devis gratuit sous 24 h ouvrables, sans envoyer votre texte</p>
   </div>
+</section>
+<section class="moment" id="page-corrigee" data-moment data-effet="reglette">
+  <div class="moment-texte">
+    <p class="surtitre">Ce que vous recevez</p>
+    <h2 data-anime="lignes">Sous la page propre, chaque correction.</h2>
+    <p data-anime>À gauche de la réglette, le suivi des modifications de votre fichier Word ; à droite, la version vierge, prête à envoyer. Rien n&#39;est réécrit sans que vous le voyiez.</p>
+  </div>
   <div class="feuille-zone">
-    <h2 class="visuellement-cache">Une page corrigée : faites glisser la réglette</h2>
-    <div class="feuille" data-feuille data-iris-centre data-visuel>
+    <div class="feuille" data-feuille data-visuel>
       <div class="feuille-etiquettes" aria-hidden="true"><span class="et-suivi">Suivi des modifications</span><span class="et-vierge">Version vierge</span></div>
       <div class="feuille-corps">
         <p class="feuille-chapitre">Chapitre 3</p>
@@ -145,6 +157,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="sommaire-tete">
     <h2 data-anime="lignes">Cinq prestations, un seul niveau d&#39;exigence</h2>
     <p data-anime>Chaque prestation se commande seule. Le prix du devis dépend du volume : la grille est dégressive.</p>
+    <figure class="media sommaire-media" data-grok data-anime="rideau" style="--cadrage:50% 55%">
+  <picture>
+    <img src="/assets/images/grok/accueil-pile-1168.webp" srcset="/assets/images/grok/accueil-pile-480.webp 480w, /assets/images/grok/accueil-pile-640.webp 640w, /assets/images/grok/accueil-pile-1168.webp 1168w" sizes="(max-width: 860px) 100vw, 32vw" alt="Cinq piles de pages imprimées tenues par des pinces, un crayon rouge devant" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
   </div>
   <ol class="sommaire-liste" data-visuel data-effet="points-de-conduite">
     <li style="--i:0">
@@ -241,14 +258,21 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="avis conteneur" id="avis">
-  <figure class="avis-citation" data-effet="guillemets">
-    <blockquote><span class="gu gu-o" aria-hidden="true">«</span><p>Un grand merci pour votre travail pointu de correction et amélioration, ainsi que la mise en page soignée.</p><span class="gu gu-f" aria-hidden="true">»</span></blockquote>
-    <figcaption>Claire P., autrice d&#39;un roman, décembre 2026</figcaption>
-  </figure>
-  <ul class="avis-chiffres" data-anime="cascade" data-visuel>
-    <li><strong>4,9/5</strong><span>sur Trustpilot</span></li>
-    <li><strong>plus de 1 000</strong><span>auteurs et étudiants accompagnés</span></li>
-  </ul>
+  <figure class="media avis-media" data-grok data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/accueil-livre-1168.webp" srcset="/assets/images/grok/accueil-livre-480.webp 480w, /assets/images/grok/accueil-livre-640.webp 640w, /assets/images/grok/accueil-livre-1168.webp 1168w" sizes="(max-width: 860px) 100vw, 38vw" alt="Un roman fraîchement imprimé, ouvert, un ruban rouge entre les pages" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="avis-corps">
+    <figure class="avis-citation" data-effet="guillemets">
+      <blockquote><span class="gu gu-o" aria-hidden="true">«</span><p>Un grand merci pour votre travail pointu de correction et amélioration, ainsi que la mise en page soignée.</p><span class="gu gu-f" aria-hidden="true">»</span></blockquote>
+      <figcaption>Claire P., autrice d&#39;un roman, décembre 2026</figcaption>
+    </figure>
+    <ul class="avis-chiffres" data-anime="cascade" data-visuel>
+      <li><strong>4,9/5</strong><span>sur Trustpilot</span></li>
+      <li><strong>plus de 1 000</strong><span>auteurs et étudiants accompagnés</span></li>
+    </ul>
+  </div>
 </section>
 <section class="bande-memoires" id="memoires">
   <figure class="media bande-media" data-grok data-fx="parallaxe" style="--cadrage:62% 55%">
@@ -267,6 +291,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="mini-test-tete">
     <h2 data-anime="lignes">Et vous, vous l&#39;auriez vue ?</h2>
     <p data-anime>Une des 25 questions du test d&#39;orthographe.</p>
+    <figure class="media mini-test-media" data-grok data-anime="rideau" style="--cadrage:50% 55%">
+  <picture>
+    <img src="/assets/images/grok/accueil-crayon-1168.webp" srcset="/assets/images/grok/accueil-crayon-480.webp 480w, /assets/images/grok/accueil-crayon-640.webp 640w, /assets/images/grok/accueil-crayon-1168.webp 1168w" sizes="(max-width: 860px) 100vw, 30vw" alt="Un crayon rouge et une gomme sur une feuille de questions" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
   </div>
   <div class="mini-test-carte" data-mini-test data-anime data-effet="mini-test" data-visuel data-bon="Bien vu : « relevé »." data-rate="Raté : c&#39;est « relevé ».">
     <p class="mt-phrase">Des fautes, il en a <span class="mt-trou" data-mt-trou>…</span> des dizaines dans ce chapitre.</p>

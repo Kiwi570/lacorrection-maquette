@@ -2,7 +2,7 @@
   "client": "La Correction",
   "activite": "formation",
   "direction": "Le texte reste le vôtre",
-  "date": "2026-12-11T12:35:52.887Z",
+  "date": "2026-12-11T14:38:42.354Z",
   "images": [
     {
       "nom": "bureau-correcteur",
@@ -153,6 +153,79 @@
         "texte parasite"
       ],
       "consigne": "A single blank cream sheet of paper on a pale oak desk, a red pencil with its eraser end worn down lying across it, a few eraser crumbs scattered on the page, the right half of the frame filled with the page, soft window light, a gentle touch of humour. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Warm natural-light editorial photography, 35mm film look, calm, precise and quietly warm mood, palette of paper white, warm ivory, ink black and one small touch of proofreader red, soft daylight from a tall window on the left, tactile uncoated cream paper, graphite, pale oak and linen, set in a quiet writer's study in an old French country house on a quiet winter morning, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/accueil-hero",
+      "fichier": "accueil-hero.jpg",
+      "page": "Accueil",
+      "emplacement": "Grande image d'ouverture, plein écran, titre posé à gauche (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "Wide cinematic view of a writer's study in early morning: on a long pale oak desk by a tall window on the right, a thick printed manuscript stacked neatly with a red pencil resting across it, a few loose pages, a cup of black coffee, a brass desk lamp softly lit, dried grasses in a stoneware vase, warm golden window light raking across the desk, all objects in the right half of the frame, the left half a calm, softly blurred warm ivory plaster wall with gentle light, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Warm natural-light editorial photography, 35mm film look, calm, precise and quietly warm mood, palette of paper white, warm ivory, ink black and one small touch of proofreader red, soft daylight from a tall window on the left, tactile uncoated cream paper, graphite, pale oak and linen, set in a quiet writer's study in an old French country house on a quiet winter morning, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/accueil-hero",
+      "fichier": "accueil-hero-mobile.jpg",
+      "page": "Accueil",
+      "emplacement": "Grande image d'ouverture, plein écran, titre posé à gauche (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "Wide cinematic view of a writer's study in early morning: on a long pale oak desk by a tall window on the right, a thick printed manuscript stacked neatly with a red pencil resting across it, a few loose pages, a cup of black coffee, a brass desk lamp softly lit, dried grasses in a stoneware vase, warm golden window light raking across the desk, all objects in the right half of the frame, the left half a calm, softly blurred warm ivory plaster wall with gentle light, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Warm natural-light editorial photography, 35mm film look, calm, precise and quietly warm mood, palette of paper white, warm ivory, ink black and one small touch of proofreader red, soft daylight from a tall window on the left, tactile uncoated cream paper, graphite, pale oak and linen, set in a quiet writer's study in an old French country house on a quiet winter morning, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/accueil-pile",
+      "fichier": "accueil-pile.jpg",
+      "page": "Accueil",
+      "emplacement": "Sommaire des prestations, grande image sous le titre",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "Five neat stacks of printed pages of different heights on a pale oak table, each held by a black binder clip, a single red pencil lying in front of them, three-quarter view from slightly above, soft daylight from a window on the left, calm and minimal, nobody. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Warm natural-light editorial photography, 35mm film look, calm, precise and quietly warm mood, palette of paper white, warm ivory, ink black and one small touch of proofreader red, soft daylight from a tall window on the left, tactile uncoated cream paper, graphite, pale oak and linen, set in a quiet writer's study in an old French country house on a quiet winter morning, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/accueil-livre",
+      "fichier": "accueil-livre.jpg",
+      "page": "Accueil",
+      "emplacement": "Avis de Claire P., grande image à gauche de la citation",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "A freshly printed paperback novel lying open on cream linen, its pages gently fanning, a thin red ribbon bookmark across the page, soft side window light, shallow depth of field, the printed lines blurred and unreadable, a cup of tea out of focus behind, calm and proud mood, nobody. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Warm natural-light editorial photography, 35mm film look, calm, precise and quietly warm mood, palette of paper white, warm ivory, ink black and one small touch of proofreader red, soft daylight from a tall window on the left, tactile uncoated cream paper, graphite, pale oak and linen, set in a quiet writer's study in an old French country house on a quiet winter morning, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/accueil-crayon",
+      "fichier": "accueil-crayon.jpg",
+      "page": "Accueil",
+      "emplacement": "Question du test, image à côté de la carte",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Close-up of a sharpened red pencil and a soft pink eraser lying on a sheet of cream paper printed with empty square answer boxes, a few eraser crumbs, warm raking light, shallow depth of field, playful and precise mood, nobody. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Warm natural-light editorial photography, 35mm film look, calm, precise and quietly warm mood, palette of paper white, warm ivory, ink black and one small touch of proofreader red, soft daylight from a tall window on the left, tactile uncoated cream paper, graphite, pale oak and linen, set in a quiet writer's study in an old French country house on a quiet winter morning, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
     }
   ]
 }

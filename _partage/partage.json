@@ -6,13 +6,13 @@
       "langue": "fr",
       "fichier": "assets/partage/accueil-fr.jpg",
       "gabarit": "droite",
-      "image": "grok/bureau-correcteur-1008.webp",
-      "poids": 65956,
+      "image": "grok/accueil-hero-1280.webp",
+      "poids": 55538,
       "sujet": {
         "x": 600,
-        "y": 0,
-        "l": 573,
-        "h": 630
+        "y": 35,
+        "l": 600,
+        "h": 595
       },
       "textes": [
         {
